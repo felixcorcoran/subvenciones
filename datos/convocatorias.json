@@ -1,5 +1,5 @@
 {
-	"actualizado": "2026-12-12T21:01:11.599Z",
+	"actualizado": "2026-12-13T05:43:47.057Z",
 	"convocatorias": [
 		{
 			"codigo": "948273",
@@ -35,12 +35,84 @@
 			"textoInicio": "Día siguiente a la publicación del extracto de la convocatoria en el B.O.P. de Alicante.",
 			"textoFin": "Finalizará el 23 de diciembre de 2026.",
 			"bases": "https://almoradi.sedelectronica.es/board/",
-			"documento": null,
-			"docs": [],
+			"documento": {
+				"id": 1575245,
+				"nombre": "DECRETO1 2026-4414 [Resolución PR_2026_4529 - Aprobación convocatoria premios XXXIII Concurso relato corto Antonio Sequeros anualidad 2026].pdf"
+			},
+			"docs": [
+				1575245,
+				1575246,
+				1575247
+			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948273",
-			"ia": null,
-			"comprobada": "2026-12-12",
-			"alta": "2026-12-12"
+			"ia": {
+				"categoria": "premio",
+				"resumen": "Certamen literario de relatos cortos, ensayos o cuentos ambientados en la comarca de la Vega Baja del Segura, convocado por el Ayuntamiento de Almoradí.",
+				"titular": "Premios del certamen literario Antonio Sequeros en Almoradí",
+				"paraQuien": "Personas físicas mayores de edad, españolas o extranjeras, naturales o residentes en la Comarca de la Vega Baja del Segura.",
+				"importe": "1.000 € para el primer premio y 500 € para el accésit",
+				"importeMaximo": 1000,
+				"plazo": "Desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia hasta el 23 de diciembre de 2026",
+				"plazoFin": null,
+				"requisitos": [
+					"Ser persona física mayor de edad, española o extranjera.",
+					"Ser natural o residir en la Comarca de la Vega Baja del Segura (Alicante).",
+					"No haber obtenido el primer premio en la edición anterior.",
+					"Presentar un máximo de 3 trabajos por autor.",
+					"Obras originales e inéditas, en prosa (ensayo, relato o cuento) y en castellano.",
+					"Extensión de 3 a 5 folios A4 por una cara, con temática sobre costumbres, historia o gentes de la Vega Baja del Segura.",
+					"Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+					"No incurrir en prohibiciones para ser beneficiario de subvenciones públicas."
+				],
+				"gastos": [],
+				"condiciones": {
+					"autonomos": "no_consta",
+					"sociedades": "no",
+					"emprendedores": "no_consta",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": "Las bases exigen presentar 5 copias en papel de las obras pero el formulario de solicitud (Anexo I) indica que se presenten por triplicado",
+				"finalidades": [],
+				"comoPedir": [
+					"Cumplimentar el modelo oficial de solicitud (Anexo I).",
+					"Preparar un sobre cerrado con las copias de la obra y el archivo digital en CD o pendrive, identificado con el título y un seudónimo.",
+					"Incluir dentro del sobre principal una plica cerrada con el seudónimo por fuera y los datos del autor en el interior.",
+					"Presentar la solicitud y el sobre en el Registro General del Ayuntamiento de Almoradí o por los medios previstos en la Ley 39/2015."
+				],
+				"documentacion": [
+					"Modelo oficial de solicitud cumplimentado (Anexo I).",
+					"Sobre cerrado identificado con el nombre del certamen.",
+					"Copias en papel de las obras literarias con título y seudónimo.",
+					"Dispositivo digital (CD o pendrive) con los relatos en formato digital.",
+					"Plica cerrada con el seudónimo y título por fuera y los datos personales en su interior.",
+					"Fotocopia del documento de identidad (DNI, NIE o pasaporte).",
+					"Declaración responsable de ser natural o residente en la Comarca de la Vega Baja del Segura.",
+					"Declaración responsable de que las obras son inéditas y no premiadas con anterioridad.",
+					"Declaración responsable de estar al corriente con Hacienda, Seguridad Social y Ayuntamiento.",
+					"Declaración responsable de no estar incurso en prohibiciones para obtener subvenciones."
+				],
+				"dondeSolicitar": "En el Registro General del Ayuntamiento de Almoradí o a través de los canales del artículo 16.4 de la Ley 39/2015",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-13",
+			"alta": "2026-12-12",
+			"cambios": [
+				{
+					"fecha": "2026-12-13",
+					"campos": [
+						"documento",
+						"documentos"
+					]
+				}
+			],
+			"iaModelo": "gemini-3.8-flash",
+			"cierreDescartado": {
+				"fecha": "2026-12-23",
+				"motivo": "la lectura de las bases tiene dudas sobre el plazo"
+			}
 		},
 		{
 			"codigo": "948272",
@@ -76,12 +148,77 @@
 			"textoInicio": "Día siguiente a la publicación del extracto de la convocatoria en el B.O.P. de Alicante.",
 			"textoFin": "Finalizará el 23 de diciembre de 2026.",
 			"bases": "https://almoradi.sedelectronica.es/board/",
-			"documento": null,
-			"docs": [],
+			"documento": {
+				"id": 1575242,
+				"nombre": "DECRETO1 2026-4416 [Resolución PR_2026_4540 - Aprobación convocatoria premios XXXVII Certamen literario Villa de Almoradí].pdf"
+			},
+			"docs": [
+				1575242,
+				1575243,
+				1575244
+			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948272",
-			"ia": null,
-			"comprobada": "2026-12-12",
-			"alta": "2026-12-12"
+			"ia": {
+				"categoria": "premio",
+				"resumen": "Concurso literario del Ayuntamiento de Almoradí para premiar obras inéditas en castellano con forma de ensayo, relato o cuento, de tema libre.",
+				"titular": "Premios del XXXVII Certamen Literario Villa de Almoradí",
+				"paraQuien": "Cualquier persona física mayor de edad, de nacionalidad española o extranjera.",
+				"importe": "Primer premio de 1.000 € y accésit de 500 € (ambos con diploma)",
+				"importeMaximo": 1000,
+				"plazo": "Hasta el 23 de diciembre de 2026",
+				"plazoFin": "2026-12-23",
+				"requisitos": [
+					"Ser persona física mayor de edad, española o extranjera",
+					"No haber obtenido el primer premio en la edición anterior",
+					"Presentar un máximo de 3 obras por autor",
+					"Obras originales e inéditas, no premiadas ni pendientes de fallo o publicación",
+					"Formato de ensayo, relato o cuento, escrito en castellano y con tema libre",
+					"Extensión máxima de 3 folios A4 a una cara (letra Arial o similar 9-12, interlineado 1,5 o doble)",
+					"Estar al corriente de pagos con Hacienda, la Seguridad Social y el Ayuntamiento de Almoradí",
+					"No estar incurso en prohibiciones para ser beneficiario de subvenciones"
+				],
+				"gastos": [],
+				"condiciones": {
+					"autonomos": "si",
+					"sociedades": "no",
+					"emprendedores": "no_consta",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": "Las bases piden presentar 5 copias en papel de la obra, pero en el formulario Anexo I se indica por triplicado.",
+				"finalidades": [],
+				"comoPedir": [
+					"Descargar y rellenar el formulario oficial de solicitud (Anexo I)",
+					"Preparar el sobre cerrado identificado con el certamen, las copias en papel, el soporte digital y la plica cerrada",
+					"Entregar la solicitud y documentación en el Registro General del Ayuntamiento o por las vías del art. 16.4 Ley 39/2015"
+				],
+				"documentacion": [
+					"Modelo oficial de solicitud (Anexo I)",
+					"Fotocopia del DNI, NIE o pasaporte",
+					"Sobre cerrado con copias de la obra indicando título y seudónimo (máximo 3 trabajos)",
+					"Dispositivo digital (CD, pendrive, etc.) con la obra en formato digital",
+					"Plica cerrada con seudónimo y título en el exterior, y datos personales dentro",
+					"Declaración responsable de que las obras son inéditas y no premiadas",
+					"Declaración responsable de estar al corriente con el Estado, la Seguridad Social y el Ayuntamiento",
+					"Declaración responsable de no incurrir en prohibiciones para recibir subvenciones"
+				],
+				"dondeSolicitar": "En el Registro General del Ayuntamiento de Almoradí o por correo postal reglamentario.",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-13",
+			"alta": "2026-12-12",
+			"cambios": [
+				{
+					"fecha": "2026-12-13",
+					"campos": [
+						"documento",
+						"documentos"
+					]
+				}
+			],
+			"iaModelo": "gemini-3.8-flash"
 		},
 		{
 			"codigo": "948263",
@@ -178,7 +315,7 @@
 				"dondeSolicitar": "En el Registro General del Concello de Folgoso do Courel o en su sede electrónica.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-12",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -286,7 +423,7 @@
 				"dondeSolicitar": "En la sede electrónica del Principado de Asturias",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-12",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -383,7 +520,7 @@
 				"dondeSolicitar": "En la Sede Electrónica del Principado de Asturias o en registros autorizados.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-12",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -482,7 +619,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo Insular de El Hierro.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -584,7 +721,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración de la Junta de Comunidades de Castilla-La Mancha.",
 				"enlaceSolicitud": "https://www.jccm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -687,7 +824,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración de la Junta de Comunidades de Castilla-La Mancha",
 				"enlaceSolicitud": "https://www.jccm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -782,7 +919,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Andratx",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -882,7 +1019,7 @@
 				"dondeSolicitar": "En la sede electrónica de la entidad colaboradora que se indique en el anuncio de apertura de plazo.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -993,7 +1130,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de Gran Canaria o en sus registros habilitados",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -1090,7 +1227,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Begues o presencialmente en su Oficina de Atención al Ciudadano",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -1190,7 +1327,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Librilla (o por los medios de registro habituales para personas físicas).",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -1277,7 +1414,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de El Paso o presencialmente en su Registro General",
 				"enlaceSolicitud": "https://sede.elpaso.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -1389,7 +1526,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia",
 				"enlaceSolicitud": "https://sede.xunta.gal/portada"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -1477,7 +1614,7 @@
 				"dondeSolicitar": "A través del Portal de Inscripciones del Ayuntamiento de Alcalá de Henares.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -1577,7 +1714,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de Gran Canaria (o en sus registros generales y desconcentrados para personas físicas).",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -1693,7 +1830,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ministerio de Vivienda y Agenda Urbana.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -1793,7 +1930,7 @@
 				"dondeSolicitar": "En el punto de acceso general electrónico de la Junta de Extremadura.",
 				"enlaceSolicitud": "https://www.juntaex.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -1899,7 +2036,7 @@
 				"dondeSolicitar": "En el Registro Electrónico General a través de la sede electrónica de la Junta de Extremadura.",
 				"enlaceSolicitud": "https://www.juntaex.es/w/0645323"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -1988,7 +2125,7 @@
 				"dondeSolicitar": "En el registro electrónico o presencialmente en el Ayuntamiento de Irura.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -2088,7 +2225,7 @@
 				"dondeSolicitar": "En el punto de acceso general electrónico de la Junta de Extremadura o presencialmente en las Oficinas de Asistencia a la Ciudadanía.",
 				"enlaceSolicitud": "https://www.juntaex.es/w/0667723"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -2197,7 +2334,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración Pública de la Región de Murcia (sede.carm.es).",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -2291,7 +2428,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Barbastro o presencialmente en su Registro General.",
 				"enlaceSolicitud": "https://barbastro.sedelectronica.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -2391,7 +2528,7 @@
 				"dondeSolicitar": "En la sede electrónica del Concello de Ames o presencialmente en los registros municipales de Bertamiráns u O Milladoiro.",
 				"enlaceSolicitud": "https://sede.concellodeames.gal/eAdmin/Sede.do"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -2501,7 +2638,7 @@
 				"dondeSolicitar": "En el Registro Electrónico de la sede electrónica del Ayuntamiento de Sevilla o en sus Oficinas de asistencia en materia de registro.",
 				"enlaceSolicitud": "https://www.sevilla.org/sede-electronica"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.7-flash"
 		},
@@ -2606,7 +2743,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Foral de Bizkaia",
 				"enlaceSolicitud": "https://www.ebizkaia.eus/es/inicio"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -2711,7 +2848,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Foral de Bizkaia",
 				"enlaceSolicitud": "https://www.ebizkaia.eus/es/inicio"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -2823,7 +2960,7 @@
 				"dondeSolicitar": "Preferentemente a través de la sede electrónica del Centro Universitario de la Guardia Civil o en su registro.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -2917,7 +3054,7 @@
 				"dondeSolicitar": "En el Registro General o a través de la sede electrónica del Ayuntamiento de Llanes",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash",
 			"cierreDescartado": {
@@ -3029,7 +3166,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia a través de la aplicación XEAGA",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -3136,7 +3273,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -3225,7 +3362,7 @@
 				"dondeSolicitar": "En la Concejalía de Festejos (Oficina administrativa) del Ayuntamiento de Talavera de la Reina",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -3321,7 +3458,7 @@
 				"dondeSolicitar": "A través de la sede electrónica correspondiente con los formularios normalizados",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -3412,7 +3549,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Cenes de la Vega",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -3512,7 +3649,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Generalitat de Catalunya",
 				"enlaceSolicitud": "https://seu.gencat.cat"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -3606,7 +3743,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Tres Cantos o presencialmente en su Registro Municipal (solo personas físicas)",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -3702,7 +3839,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat de Catalunya",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -3804,7 +3941,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia o presencialmente en registros oficiales para personas físicas",
 				"enlaceSolicitud": "https://sede.xunta.gal"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -3910,7 +4047,7 @@
 				"dondeSolicitar": "En el portal corporativo de tramitación Canal Empresa de la Generalitat de Catalunya.",
 				"enlaceSolicitud": "https://canalempresa.gencat.cat"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -4017,7 +4154,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración Pública de la Región de Murcia (sede.carm.es), a través del procedimiento 1440.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.7-flash",
 			"cambios": [
@@ -4120,7 +4257,7 @@
 				"dondeSolicitar": "En el Portal de Subvenciones de la Diputació de Girona o presencialmente en su Registro General",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -4235,7 +4372,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Región de Murcia (procedimiento 4583) o en registros públicos",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -4380,7 +4517,7 @@
 				"dondeSolicitar": "En la sede electrónica del Instituto de Fomento de la Región de Murcia",
 				"enlaceSolicitud": "https://sede.institutofomentomurcia.es/infodirecto"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -4470,7 +4607,7 @@
 				"dondeSolicitar": "Al formalizar la póliza de seguro con la entidad aseguradora o mediador habitual de AGROSEGURO.",
 				"enlaceSolicitud": "http://www.caib.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -4558,7 +4695,7 @@
 				"dondeSolicitar": "En la sede electrónica del Concello de Lugo o en el Registro General municipal.",
 				"enlaceSolicitud": "https://www.lugo.gal/portal/tramites/X100"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -4673,7 +4810,7 @@
 				"dondeSolicitar": "En la sede electrónica asociada del Ministerio de Vivienda y Agenda Urbana",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-11",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -4809,7 +4946,7 @@
 				"dondeSolicitar": "En la ficha del Catálogo de Trámites del Portal de Gobierno de Navarra, a través de su Registro General Electrónico.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -4921,7 +5058,7 @@
 				"dondeSolicitar": "A través de la sede electrónica de la Ciudad Autónoma de Ceuta o del Portal del Ciudadano de PROCESA.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -5025,7 +5162,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat Valenciana",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-07",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -5153,7 +5290,7 @@
 				"dondeSolicitar": "En el Portal del Ciudadano de PROCESA",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -5258,7 +5395,7 @@
 				"dondeSolicitar": "A través de la sociedad de fomento PROCESA por medios electrónicos.",
 				"enlaceSolicitud": "https://sede.procesa.es/eAdmin/Registrar.do?action=infoTramite&tipoReg=26"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -5363,7 +5500,7 @@
 				"dondeSolicitar": "En el Registro de PROCESA Sociedad de Desarrollo de Ceuta",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -5449,7 +5586,7 @@
 				"dondeSolicitar": "En la sede electrónica o presencialmente en el Registro General del Ayuntamiento de Xixona.",
 				"enlaceSolicitud": "https://sede.xixona.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-07",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -5553,7 +5690,7 @@
 				"dondeSolicitar": "En la sede electrónica de PROCESA o Registro de PROCESA Sociedad de Desarrollo de Ceuta.",
 				"enlaceSolicitud": "https://sede.procesa.es/eAdmin/Registrar.do?action=infoTramite&tipoReg=26"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -5658,7 +5795,7 @@
 				"dondeSolicitar": "A través de PROCESA (Sociedad de Desarrollo de Ceuta)",
 				"enlaceSolicitud": "https://sede.procesa.es/eAdmin/Registrar.do?action=infoTramite&tipoReg=26"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -5762,7 +5899,7 @@
 				"dondeSolicitar": "A través del registro o sede electrónica de PROCESA Sociedad de Desarrollo de Ceuta.",
 				"enlaceSolicitud": "https://sede.procesa.es/eAdmin/Registrar.do?action=infoTramite&tipoReg=26"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -5868,7 +6005,7 @@
 				"dondeSolicitar": "A través del Registro de PROCESA Sociedad de Desarrollo de Ceuta.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -5962,7 +6099,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de la Villa Histórica de Santiago del Teide",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-07",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -6017,7 +6154,7 @@
 			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947054",
 			"ia": null,
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-04",
 			"iaIntentos": 3,
 			"iaIntentadoEl": "2026-12-05",
@@ -6112,7 +6249,7 @@
 				"dondeSolicitar": "En las urnas de los comercios participantes de Begues",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-04",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -6212,7 +6349,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Junta de Comunidades de Castilla-La Mancha",
 				"enlaceSolicitud": "https://www.jccm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-04",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -6317,7 +6454,7 @@
 				"dondeSolicitar": "En el Registro del Ayuntamiento de Zorita de los Canes o a través de su sede electrónica",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-04",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -6432,7 +6569,7 @@
 				"dondeSolicitar": "En la sede electrónica del Gobierno de Cantabria",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-04",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -6518,7 +6655,7 @@
 				"dondeSolicitar": "En la Sede Electrónica del Ayuntamiento de Fuente Álamo",
 				"enlaceSolicitud": "https://ayto-fuentealamo.es/sedeelectronica/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"cambios": [
 				{
@@ -6625,7 +6762,7 @@
 				"dondeSolicitar": "En la sede electrónica del Principado de Asturias.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-04",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -6737,7 +6874,7 @@
 				"dondeSolicitar": "A través de la plataforma telemática SUBTEL, en la sede electrónica de la Diputación Provincial de A Coruña",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -6840,7 +6977,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Guadalajara o a través de los canales de registro administrativo.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -6942,7 +7079,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Guadalajara.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-09",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -7038,7 +7175,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Tordera o presencialmente en la OAC",
 				"enlaceSolicitud": "https://etram.seu-e.cat/tramits/828450006/inscripcio-concurs-pessebres"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -7206,7 +7343,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia o a través de la página web del Inega.",
 				"enlaceSolicitud": "https://sede.xunta.gal"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -7373,7 +7510,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia y en la página web del Inega",
 				"enlaceSolicitud": "https://sede.xunta.gal"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -7486,7 +7623,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia o en la web del Inega",
 				"enlaceSolicitud": "https://sede.xunta.gal"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -7588,7 +7725,7 @@
 				"dondeSolicitar": "En la plataforma de tramitación del Portal de subvenciones de la Diputació de Girona",
 				"enlaceSolicitud": "https://seu.ddgi.cat/subvencions"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -7701,7 +7838,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia o en la página web del Inega.",
 				"enlaceSolicitud": "https://sede.xunta.gal"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -7864,7 +8001,7 @@
 				"dondeSolicitar": "En la sede electrónica del Instituto de Fomento de la Región de Murcia.",
 				"enlaceSolicitud": "https://sede.institutofomentomurcia.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -7963,7 +8100,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
 				"enlaceSolicitud": "https://www.jccm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -8075,7 +8212,7 @@
 				"dondeSolicitar": "En la sede electrónica del Consell Insular de Menorca o presencialmente para personas físicas en Maó y Ciutadella",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-10",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -8189,7 +8326,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Cámara de Comercio de Gran Canaria",
 				"enlaceSolicitud": "https://sede.camaragrancanaria.org/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -8291,7 +8428,7 @@
 				"dondeSolicitar": "En la sede electrónica de Castilla y León o, para personas físicas, de forma presencial en el Servicio Territorial de Agricultura, Ganadería y Desarrollo Rural de la provincia.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -8401,7 +8538,7 @@
 				"dondeSolicitar": "En la página web del Instituto de Fomento de la Región de Murcia.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -8545,7 +8682,7 @@
 				"dondeSolicitar": "En la sede electrónica del Principado de Asturias.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -8690,7 +8827,7 @@
 				"dondeSolicitar": "En la sede electrónica del Principado de Asturias",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -8795,7 +8932,7 @@
 				"dondeSolicitar": "En la sede electrónica del Principado de Asturias.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -8915,7 +9052,7 @@
 				"dondeSolicitar": "En la sede de la Diputación de León o en los registros previstos en la Ley 39/2015",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -9010,7 +9147,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Generalitat de Catalunya",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -9116,7 +9253,7 @@
 				"dondeSolicitar": "Preferentemente por vía telemática en la sede electrónica del Ayuntamiento de Meliana, o presencialmente en casos justificados.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -9200,7 +9337,7 @@
 				"dondeSolicitar": "En la Sede electrónica correspondiente a través de la aplicación SIDER.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -9309,7 +9446,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Comunidad Autónoma de las Illes Balears",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -9419,7 +9556,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de las Illes Balears o en los registros del FOGAIBA y la Consejería de Agricultura, Pesca y Medio Natural.",
 				"enlaceSolicitud": "http://www.caib.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -9530,7 +9667,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Comunidad Autónoma de las Illes Balears o en los registros del FOGAIBA y la Consejería",
 				"enlaceSolicitud": "http://www.caib.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -9643,7 +9780,7 @@
 				"dondeSolicitar": "En la sede electrónica del FOGAIBA",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -9763,7 +9900,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la CAIB.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -9859,7 +9996,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputació de Girona",
 				"enlaceSolicitud": "https://seu.ddgi.cat/subvencions"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -9966,7 +10103,7 @@
 				"dondeSolicitar": "En la sede electrónica o página web del FOGAIBA",
 				"enlaceSolicitud": "http://www.caib.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -10063,7 +10200,7 @@
 				"dondeSolicitar": "En la Oficina de Turismo de Llanes o mediante correo electrónico",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -10155,7 +10292,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Torrevieja",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -10312,7 +10449,7 @@
 				"dondeSolicitar": "En la sede electrónica del Instituto de Fomento de la Región de Murcia",
 				"enlaceSolicitud": "https://sede.institutofomentomurcia.es/infodirecto"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -10422,7 +10559,7 @@
 				"dondeSolicitar": "En la ficha correspondiente del Catálogo de Trámites del Portal del Gobierno de Navarra.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -10534,7 +10671,7 @@
 				"dondeSolicitar": "En la ficha correspondiente del Catálogo de Trámites del Portal del Gobierno de Navarra (www.navarra.es).",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -10638,7 +10775,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat Valenciana.",
 				"enlaceSolicitud": "https://sede.gva.es/es/proc18528"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -10734,7 +10871,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Junta de Comunidades de Castilla-La Mancha",
 				"enlaceSolicitud": "https://www.jccm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -10845,7 +10982,7 @@
 				"dondeSolicitar": "En el catálogo de servicios del Portal del Gobierno de Navarra",
 				"enlaceSolicitud": "https://www.navarra.es/es/tramites/on/-/line/subvenciones-para-la-mejora-de-la-competitividad-de-las-pymes-turisticas-inscritas-en-el-registro-de-turismo-de-navarra"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-03",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -10922,7 +11059,7 @@
 			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945966",
 			"ia": null,
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-02",
 			"cambios": [
 				{
@@ -10933,8 +11070,8 @@
 					]
 				}
 			],
-			"iaIntentos": 2,
-			"iaIntentadoEl": "2026-12-12",
+			"iaIntentos": 3,
+			"iaIntentadoEl": "2026-12-13",
 			"iaError": "no es un PDF (rev ANTICIPADA 27 CONVO CULTURA JOVE cast.docx)"
 		},
 		{
@@ -11028,7 +11165,7 @@
 				"dondeSolicitar": "En el Ayuntamiento de Griñón o en su sede electrónica",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-02",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -11239,7 +11376,7 @@
 				"dondeSolicitar": "En la ficha correspondiente del Catálogo de Trámites del Portal del Gobierno de Navarra.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-02",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -11325,7 +11462,7 @@
 				"dondeSolicitar": "En el Centro Cultural de Guadassuar",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-02",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -11410,7 +11547,7 @@
 				"dondeSolicitar": "En el Centro Cultural de Guadassuar",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-02",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -11497,7 +11634,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat de Catalunya o presencialmente en oficinas de atención ciudadana para personas físicas no obligadas.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-02",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -11610,7 +11747,7 @@
 				"dondeSolicitar": "En la sede electrónica del Concello de Lugo",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-02",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -11714,7 +11851,7 @@
 				"dondeSolicitar": "En la sede electrónica o en el Registro de la Diputación Provincial de Soria.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"cambios": [
 				{
@@ -11840,7 +11977,7 @@
 				"dondeSolicitar": "En la Concejalía de Comercio del Ayuntamiento de Benidorm o a través de su sede electrónica y web.",
 				"enlaceSolicitud": "https://benidorm.org/es/ayuntamiento/concejalias/comercio-e-industria/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cierreDescartado": {
@@ -11931,7 +12068,7 @@
 				"dondeSolicitar": "Se aplica de oficio en la liquidación de la tasa de 2026; si se requieren datos bancarios, se presentan en el Ayuntamiento correspondiente o en la sede electrónica del Consorcio.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -12017,7 +12154,7 @@
 				"dondeSolicitar": "En el Registro General del Ayuntamiento de Huelva o por los medios previstos en el artículo 16 de la Ley 39/2015",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -12143,7 +12280,7 @@
 				"dondeSolicitar": "En la sede electrónica del Instituto de Fomento de la Región de Murcia (INFO).",
 				"enlaceSolicitud": "https://sede.institutofomentomurcia.es/infodirecto"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.7-flash",
 			"cambios": [
@@ -12230,7 +12367,7 @@
 				"dondeSolicitar": "A través de la extranet de las administraciones catalanas (eacat.cat) o de Trámites Gencat según el tipo de solicitante.",
 				"enlaceSolicitud": "https://web.gencat.cat/ca/tramits/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -12311,7 +12448,7 @@
 				"dondeSolicitar": "A través del sistema de solicitud única de la PAC de Castilla-La Mancha.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
@@ -12418,7 +12555,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Comunidad Autónoma de las Illes Balears.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -12508,7 +12645,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Comunidad Autónoma de las Illes Balears o en los registros del FOGAIBA.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -12609,7 +12746,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Comunidad Autónoma de las Illes Balears o en los registros del FOGAIBA.",
 				"enlaceSolicitud": "http://www.caib.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -12710,7 +12847,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Comunidad Autónoma de las Illes Balears.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -12803,7 +12940,7 @@
 				"dondeSolicitar": "Por correo electrónico a turismo@pilardelahoradada.org",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -12910,7 +13047,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Foral de Bizkaia o presencialmente en el Registro del Servicio de Desarrollo Rural en Bilbao.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-30",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -12998,7 +13135,7 @@
 				"dondeSolicitar": "Por medios telemáticos a través de la plataforma de trámites de la Generalitat de Catalunya o en la ventanilla única de subvenciones del Departamento de Cultura.",
 				"enlaceSolicitud": "http://cultura.gencat.cat/subvencions"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-27",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -13106,7 +13243,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ministerio de Cultura.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-27",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -13212,7 +13349,7 @@
 				"dondeSolicitar": "En la Ventanilla Electrónica de la Junta de Andalucía",
 				"enlaceSolicitud": "https://veaja.cloud.juntadeandalucia.es/inicio"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-27",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -13337,7 +13474,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Benitachell o presencialmente en la Oficina de Atención al Ciudadano (Calle Les Escoles, 2)",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-27",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -13434,7 +13571,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Petrer.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-27",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -13536,7 +13673,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Comunidad de Madrid.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-27",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -13637,7 +13774,7 @@
 				"dondeSolicitar": "A través del registro electrónico de la sede electrónica de la Comunidad de Madrid.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-27",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -13749,7 +13886,7 @@
 				"dondeSolicitar": "En la sede electrónica asociada del Ministerio de Cultura",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-27",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -13836,93 +13973,9 @@
 				"dondeSolicitar": null,
 				"enlaceSolicitud": "https://sede.gobiernodecanarias.org"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-27",
 			"iaModelo": "gemini-3.6-flash"
-		},
-		{
-			"codigo": "945135",
-			"titulo": "XX CONCURSO DE DECORACIÓN DE NADAL 2026",
-			"organo": {
-				"nivel1": "LOCAL",
-				"nivel2": "SANTA COMBA",
-				"nivel3": "AYUNTAMIENTO DE SANTA COMBA"
-			},
-			"sede": "www.santacomba.es ou na sede da Asociación de empresarios de Santa Comba ou presencialmento no rexistro do Concello de Santa Comba",
-			"publicada": "2026-11-26",
-			"tipo": "Concurrencia competitiva - canónica",
-			"presupuesto": 1200,
-			"beneficiarios": [
-				"PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
-				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-			],
-			"sectores": [
-				{
-					"codigo": "47",
-					"nombre": "Comercio al por menor"
-				}
-			],
-			"regiones": [
-				{
-					"codigo": "ES111",
-					"nombre": "A Coruña"
-				}
-			],
-			"finalidad": "Comercio, Turismo y Pymes",
-			"inicio": null,
-			"fin": null,
-			"textoInicio": "DENDE AS 10:00 HORAS DO DÍA 1 DE DECEMBRO DE 2026",
-			"textoFin": "ATA AS 13 HORAS DO DÍA 12 DE DECEMBRO DE 2026",
-			"bases": "https://www.santacomba.es/wp-content/uploads/2026/11/Decoracion_Nadal_2026_Bases.pdf",
-			"documento": {
-				"id": 1564033,
-				"nombre": "1 1 Bases concurso Decoración Navidena  2026.pdf"
-			},
-			"docs": [
-				1564033,
-				1564036,
-				1564037
-			],
-			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945135",
-			"ia": {
-				"categoria": "premio",
-				"resumen": "El Ayuntamiento de Santa Comba premia la mejor decoración e iluminación navideña en escaparates y zonas de atención al cliente del comercio local, repartiendo vales de compra para gastar en tiendas del municipio.",
-				"titular": "Concurso de decoración navideña en Santa Comba",
-				"paraQuien": "Comercios, tiendas y empresas ubicadas en Santa Comba (también particulares residentes)",
-				"importe": "Premios en vales de compra de 300 € (1.er premio), 250 € (2.º), 150 € (3.er) y 100 € (4.º)",
-				"importeMaximo": 300,
-				"plazo": "Hasta las 13:00 h del 12 de diciembre de 2026",
-				"plazoFin": "2026-12-12",
-				"requisitos": [
-					"Tener un establecimiento comercial, tienda o empresa con sede en el municipio de Santa Comba",
-					"Tener la decoración navideña visible al público, sobre todo en escaparates o zonas de atención",
-					"Mantener la decoración expuesta desde el 12 de diciembre de 2026 hasta el 7 de enero de 2027"
-				],
-				"gastos": [],
-				"condiciones": {
-					"autonomos": "si",
-					"sociedades": "si",
-					"emprendedores": "no",
-					"maxEmpleados": null,
-					"antiguedadMinMeses": null,
-					"antiguedadMaxMeses": null,
-					"municipio": "Santa Comba"
-				},
-				"dudas": null,
-				"finalidades": [],
-				"comoPedir": [
-					"Recoge el formulario de inscripción en la sede de la Asociación de Empresarios o en el Registro General del Ayuntamiento de Santa Comba",
-					"Rellena el formulario y preséntalo antes de que termine el plazo fijado"
-				],
-				"documentacion": [
-					"Formulario de inscripción"
-				],
-				"dondeSolicitar": "En la sede de la Asociación de Empresarios o en el Registro General del Ayuntamiento de Santa Comba",
-				"enlaceSolicitud": null
-			},
-			"comprobada": "2026-12-12",
-			"alta": "2026-11-26",
-			"iaModelo": "gemini-3.8-flash"
 		},
 		{
 			"codigo": "945115",
@@ -14020,7 +14073,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Comunidad Autónoma de las Illes Balears",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -14120,7 +14173,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Comunidad Autónoma de las Illes Balears",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -14216,7 +14269,7 @@
 				"dondeSolicitar": "En el Registro Electrónico del Ayuntamiento de Los Alcázares o en los registros de la Ley 39/2015.",
 				"enlaceSolicitud": "https://sede.losalcazares.regiondemurcia.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
@@ -14328,7 +14381,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de Gran Canaria.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -14429,7 +14482,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -14522,7 +14575,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Alginet o en su registro general",
 				"enlaceSolicitud": "https://alginet.sedipualba.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.7-flash"
 		},
@@ -14616,7 +14669,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat de Catalunya",
 				"enlaceSolicitud": "https://web.gencat.cat/ca/tramits/tramits-temes/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cierreDescartado": {
@@ -14713,7 +14766,7 @@
 				"dondeSolicitar": "En la Sede electrónica de la Generalitat de Catalunya",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -14817,7 +14870,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Orduña o en el Registro de Entrada Municipal.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -14914,7 +14967,7 @@
 				"dondeSolicitar": "En el registro electrónico de la UPV o en el Registro Electrónico Común de la Administración del Estado.",
 				"enlaceSolicitud": "https://sede.upv.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -15001,7 +15054,7 @@
 				"dondeSolicitar": "En el registro del Ayuntamiento de Malpica de Bergantiños de forma presencial o telemática.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -15165,7 +15218,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ministerio de Vivienda y Agenda Urbana",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"cambios": [
 				{
@@ -15265,7 +15318,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Junta de Comunidades de Castilla-La Mancha",
 				"enlaceSolicitud": "https://www.jccm.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -15379,7 +15432,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ministerio de Cultura.",
 				"enlaceSolicitud": "https://sede.mcu.gob.es/SedeApp/SecuredArea/MiSitio/inicio"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -15472,7 +15525,7 @@
 				"dondeSolicitar": "En el Servicio de Dinamización Comercial del Ayuntamiento de Villanueva de la Serena (presencial, correo electrónico o teléfono)",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -15578,7 +15631,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia",
 				"enlaceSolicitud": "https://sede.xunta.gal/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -15663,7 +15716,7 @@
 				"dondeSolicitar": null,
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -15766,7 +15819,7 @@
 				"dondeSolicitar": "En la Sede Electrónica del Ministerio de Cultura (o en registros oficiales presenciales para personas físicas).",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -15876,7 +15929,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ministerio de Cultura.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -16018,7 +16071,7 @@
 				"dondeSolicitar": "En la sede electrónica del Instituto de Fomento de la Región de Murcia",
 				"enlaceSolicitud": "https://sede.institutofomentomurcia.es/infodirecto"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -16116,7 +16169,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración de la Junta de Comunidades de Castilla-La Mancha",
 				"enlaceSolicitud": "https://www.jccm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
@@ -16218,7 +16271,7 @@
 				"dondeSolicitar": "En la aplicación Innovación Docente/Mis solicitudes PICO de la Universidad de Castilla-La Mancha.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -16308,7 +16361,7 @@
 				"dondeSolicitar": "En la sede electrónica del Patronato Provincial Escuela de Tauromaquia de Badajoz.",
 				"enlaceSolicitud": "https://sede.dip-badajoz.es/portal/entidades.do?ent_id=18&idioma=1"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-25",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -16421,7 +16474,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Provincial de Jaén",
 				"enlaceSolicitud": "https://sede.dipujaen.es/AyudaSubvenciones"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -16513,7 +16566,7 @@
 				"dondeSolicitar": "En la Sede electrónica de la Generalitat de Catalunya",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
@@ -16626,7 +16679,7 @@
 				"dondeSolicitar": "En el Registro Electrónico de la sede electrónica del Ayuntamiento de Sevilla.",
 				"enlaceSolicitud": "https://www.sevilla.org/sede-electronica"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -16736,7 +16789,7 @@
 				"dondeSolicitar": "En la sede electrónica del Gobierno Vasco o presencialmente en dependencias del Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca",
 				"enlaceSolicitud": "https://www.euskadi.eus/servicios/1017307"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -16832,7 +16885,7 @@
 				"dondeSolicitar": "En el Registro General del Ayuntamiento de El Viso o por correo postal/mensajería.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -16935,7 +16988,7 @@
 				"dondeSolicitar": "En el Gestor de Ayudas de SODERCAN o presencialmente en su sede de Santander para personas físicas.",
 				"enlaceSolicitud": "https://ayudas.sodercan.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -17035,7 +17088,7 @@
 				"dondeSolicitar": "En la sede electrónica o en la Oficina de Servicio al Ciudadano (OAC) del Ayuntamiento de Tordera.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -17137,7 +17190,7 @@
 				"dondeSolicitar": "En la plataforma electrónica Gestor de Ayudas de SODERCAN o presencialmente en su sede para personas físicas.",
 				"enlaceSolicitud": "https://ayudas.sodercan.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -17244,7 +17297,7 @@
 				"dondeSolicitar": "A través del Gestor de Ayudas de SODERCAN o presencialmente en su sede para personas físicas.",
 				"enlaceSolicitud": "https://ayudas.sodercan.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -17335,7 +17388,7 @@
 				"dondeSolicitar": "En la oficina virtual de la Consejería de Empleo, Empresa y Trabajo Autónomo de la Junta de Andalucía",
 				"enlaceSolicitud": "https://juntadeandalucia.es/servicios/sede/tramites/procedimientos/detalle/25922.html"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -17454,7 +17507,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Basauri o en sus Oficinas de Información y Atención Ciudadana",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-12-04",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -17555,7 +17608,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración de la Junta de Comunidades de Castilla-La Mancha",
 				"enlaceSolicitud": "https://www.jccm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
@@ -17748,7 +17801,7 @@
 				"dondeSolicitar": "En la Sede electrónica de la Cámara de Comercio de Madrid.",
 				"enlaceSolicitud": "https://sede.camara.es/sede/madrid"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -17851,7 +17904,7 @@
 				"dondeSolicitar": "En la ficha telemática de la ayuda en el portal del Gobierno de Navarra.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-24",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -17955,7 +18008,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Provincial de Jaén.",
 				"enlaceSolicitud": "https://sede.dipujaen.es/AyudaSubvenciones"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -18048,7 +18101,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Generalitat.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
@@ -18167,7 +18220,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat Valenciana o a través de la web del IVACE",
 				"enlaceSolicitud": "https://sede.gva.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -18258,7 +18311,7 @@
 				"dondeSolicitar": "En el Registro General Electrónico de la Administración de la Comunidad Foral de Navarra.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -18353,7 +18406,7 @@
 				"dondeSolicitar": "En la Concejalía de Agricultura y Ganadería del Ayuntamiento de Xove",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -18435,7 +18488,7 @@
 				"dondeSolicitar": "En el Registro de Entrada del Ayuntamiento de Archidona de forma presencial o a través de su Sede Electrónica.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -18532,7 +18585,7 @@
 				"dondeSolicitar": "En la oficina de asistencia en materia de registro del Ayuntamiento de Xove o a través de su sede electrónica.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -18628,7 +18681,7 @@
 				"dondeSolicitar": "En la plataforma telemática SUBTEL a través de la sede electrónica de la Diputación Provincial de A Coruña",
 				"enlaceSolicitud": "https://emprego.dacoruna.gal/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -18725,7 +18778,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Provincial de A Coruña a través de la plataforma SUBTeL",
 				"enlaceSolicitud": "https://emprego.dacoruna.gal/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -18830,7 +18883,7 @@
 				"dondeSolicitar": "En la plataforma telemática SUBTEL, a través de la sede electrónica de la Diputación Provincial de A Coruña.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -18917,7 +18970,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Loeches.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -19010,7 +19063,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Diputación de València",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -19108,7 +19161,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Loeches.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -19208,7 +19261,7 @@
 				"dondeSolicitar": "En el Registro General Electrónico del Ayuntamiento de Zaragoza.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -19306,7 +19359,7 @@
 				"dondeSolicitar": "En el Registro General Electrónico del Ayuntamiento de Zaragoza.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -19478,7 +19531,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Mataró.",
 				"enlaceSolicitud": "https://www.mataro.cat"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -19589,7 +19642,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat Valenciana o presencialmente en sus direcciones territoriales.",
 				"enlaceSolicitud": "https://sede.gva.es/es/proc113637"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -19683,7 +19736,7 @@
 				"dondeSolicitar": "En la Sede Electrónica y en la página web de la AGAUR.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -19786,7 +19839,7 @@
 				"dondeSolicitar": "En la sede electrónica de PROCESA",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -19862,7 +19915,7 @@
 				"dondeSolicitar": null,
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -19947,7 +20000,7 @@
 				"dondeSolicitar": "En el Registro del Ayuntamiento de Arteixo o en su sede electrónica",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -20055,7 +20108,7 @@
 				"dondeSolicitar": "En el Registro Electrónico del Gobierno de Aragón a través de su tramitador online.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"cambios": [
 				{
@@ -20161,7 +20214,7 @@
 				"dondeSolicitar": "En las urnas de los establecimientos adheridos de Sant Andreu de la Barca y en el Teatro Núria Espert el día del sorteo",
 				"enlaceSolicitud": "https://sabarca.cat/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -20262,7 +20315,7 @@
 				"dondeSolicitar": "En la Sede Electrónica del Ayuntamiento de Alcañiz",
 				"enlaceSolicitud": "https://sede.alcaniz.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -20363,7 +20416,7 @@
 				"dondeSolicitar": "En la sede electrónica del Instituto Menorquín de Estudios (IME).",
 				"enlaceSolicitud": "https://ime.cime.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -20474,7 +20527,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Fregenal de la Sierra",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -20565,7 +20618,7 @@
 				"dondeSolicitar": "En el Registro del Ayuntamiento de Ponferrada, dirigido al Área de Fiestas",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -20645,7 +20698,7 @@
 				"dondeSolicitar": "En el registro general de entrada del Ayuntamiento de Albal.",
 				"enlaceSolicitud": "https://albal.es/content-albal/uploads/2026/11/CONVOCATORIA-CONCURSO-ESCAPARATES-NAVIDENOS-2026.-SEFYCU-8853787.pdf"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -20724,7 +20777,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Vegadeo",
 				"enlaceSolicitud": "https://vegadeo.sedelectronica.e-ayuntamiento.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -20822,7 +20875,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de El Hierro",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -20899,7 +20952,7 @@
 				"dondeSolicitar": null,
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-26",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -21004,7 +21057,7 @@
 				"dondeSolicitar": "En el Registro de entrada del Ayuntamiento de Castelló d'Empúries o por los medios señalados en el artículo 16.4 de la Ley 39/2015.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -21094,7 +21147,7 @@
 				"dondeSolicitar": "En el Registro de entrada del Ayuntamiento de Castelló d'Empúries o mediante los medios señalados en el artículo 16.4 de la Ley 39/2015.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -21183,7 +21236,7 @@
 				"dondeSolicitar": "En el Registro Electrónico General de la Sede Electrónica de la Junta de Extremadura.",
 				"enlaceSolicitud": "https://sede.gobex.es/SEDE/registroGeneral/registroGeneral.jsf"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-19",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -21285,7 +21338,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de El Hierro o en el Registro General del Cabildo",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"cambios": [
 				{
@@ -21387,7 +21440,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de El Hierro",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -21483,7 +21536,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de El Hierro.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -21585,7 +21638,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de El Hierro.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -21679,7 +21732,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Fraga.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -21765,7 +21818,7 @@
 				"dondeSolicitar": "En la extranet de las administraciones catalanas EACAT (entes públicos) o en Tràmits gencat / Canal Empresa (resto de solicitantes).",
 				"enlaceSolicitud": "https://canalempresa.gencat.cat/tramits"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -21878,7 +21931,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo Insular de El Hierro",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -21970,7 +22023,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -22045,7 +22098,7 @@
 				"dondeSolicitar": null,
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -22092,7 +22145,7 @@
 			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942947",
 			"ia": null,
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaIntentos": 3,
 			"iaIntentadoEl": "2026-12-05",
@@ -22201,7 +22254,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Universidad de La Rioja",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -22287,7 +22340,7 @@
 				"dondeSolicitar": "En la Sede electrónica de la Generalitat de Catalunya",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
@@ -22399,7 +22452,7 @@
 				"dondeSolicitar": "En la Sede Electrónica o presencialmente en el Registro General del Ayuntamiento de Santa Margarida de Montbui",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -22498,7 +22551,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Comunidad Autónoma de las Illes Balears",
 				"enlaceSolicitud": "https://seuelectronica.caib.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"cambios": [
 				{
@@ -22615,7 +22668,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Provincial de Burgos.",
 				"enlaceSolicitud": "https://sede.diputaciondeburgos.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -22701,7 +22754,7 @@
 				"dondeSolicitar": "En la plataforma de subvenciones de la Diputació de Girona",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cierreDescartado": {
@@ -22794,7 +22847,7 @@
 				"dondeSolicitar": "En la plataforma de subvenciones de la Diputación de Girona",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -22882,7 +22935,7 @@
 				"dondeSolicitar": "En la plataforma de subvenciones de la Diputació de Girona en la Sede electrónica.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cierreDescartado": {
@@ -22968,7 +23021,7 @@
 				"dondeSolicitar": "En el Registro del Ayuntamiento, en la Sede Electrónica o por correo electrónico.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -23060,7 +23113,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Provincial de Huelva",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-18",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -23158,7 +23211,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Junta de Comunidades de Castilla-La Mancha",
 				"enlaceSolicitud": "https://www.jccm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -23288,7 +23341,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Pego",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -23334,7 +23387,7 @@
 			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942560",
 			"ia": null,
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaIntentos": 3,
 			"iaIntentadoEl": "2026-12-05",
@@ -23420,7 +23473,7 @@
 				"dondeSolicitar": "En la Sede electrónica",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"cambios": [
 				{
@@ -23543,7 +23596,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Comunidad Autónoma de la Región de Murcia",
 				"enlaceSolicitud": "https://sede.carm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.5-flash",
 			"cambios": [
@@ -23646,7 +23699,7 @@
 				"dondeSolicitar": "En la plataforma de subvenciones de la sede electrónica de la Diputació de Girona",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.8-flash"
 		},
@@ -23737,7 +23790,7 @@
 				"dondeSolicitar": "A través de la aplicación PDR LEADER en la web del Gobierno de La Rioja",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -23837,7 +23890,7 @@
 				"dondeSolicitar": "A través de la aplicación PDR LEADER en la página web del Gobierno de La Rioja",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
@@ -23944,7 +23997,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo Insular de El Hierro",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -24045,7 +24098,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo Insular de El Hierro",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -24131,7 +24184,7 @@
 				"dondeSolicitar": "En el Registro General del Ayuntamiento de Santomera.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -24240,7 +24293,7 @@
 				"dondeSolicitar": "En la sede electrónica del Consell Insular de Formentera (OVAC) o en la Oficina de Atención al Ciudadano",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -24334,7 +24387,7 @@
 				"dondeSolicitar": "En la Oficina Joven del Pallars Jussà de forma presencial o en la sede electrónica del Consejo Comarcal del Pallars Jussà",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -24430,7 +24483,7 @@
 				"dondeSolicitar": "En la sede electrónica o en el Registro presencial del Ayuntamiento de Sopela",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -24541,7 +24594,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Provincial de Málaga",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
@@ -24643,7 +24696,7 @@
 				"dondeSolicitar": "Exclusivamente por vía electrónica a través de la aplicación PDR LEADER del Gobierno de La Rioja",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"cambios": [
 				{
@@ -24739,7 +24792,7 @@
 				"dondeSolicitar": "En la sede electrónica o en el Registro del Ayuntamiento de Valdepeñas.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -24938,7 +24991,7 @@
 				"dondeSolicitar": "En la sede electrónica del Instituto de Fomento de la Región de Murcia",
 				"enlaceSolicitud": "https://sede.institutofomentomurcia.es/infodirecto"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -25020,7 +25073,7 @@
 				"dondeSolicitar": "En la sede electrónica, en el registro general del Ayuntamiento de San Lorenzo de El Escorial o por correo electrónico en comercio@aytosanlorenzo.es",
 				"enlaceSolicitud": "https://www.aytosanlorenzo.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -25108,7 +25161,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Nava o en su Registro General.",
 				"enlaceSolicitud": "https://aytonava.sedelectronica.e-ayuntamiento.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-16",
 			"iaModelo": "gemini-3.5-flash"
 		},
@@ -25205,7 +25258,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de El Viso del Alcor o en su registro municipal.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-23",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -25296,7 +25349,7 @@
 				"dondeSolicitar": "En la sede electrónica o en el Registro de Entrada del Ayuntamiento de Carlet.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-14",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -25402,7 +25455,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputació de Lleida a través del trámite de instancia genérica",
 				"enlaceSolicitud": "https://convocatoriaESALsalut.diputaciolleida.cat/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -25510,7 +25563,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia",
 				"enlaceSolicitud": "https://sede.xunta.gal"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -25626,7 +25679,7 @@
 				"dondeSolicitar": "En las dependencias del Ayuntamiento de Segorbe",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash",
 			"cierreDescartado": {
 				"fecha": "2026-11-27",
@@ -25709,7 +25762,7 @@
 				"dondeSolicitar": "A través de la web de Trámites gencat, Canal Empresa o la extranet de las administraciones catalanas según el tipo de solicitante.",
 				"enlaceSolicitud": "https://web.gencat.cat/ca/tramits/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
 				{
@@ -25808,7 +25861,7 @@
 				"dondeSolicitar": "En el portal Canal Empresa o Tràmites gencat (y en la extranet EACAT para entes públicos).",
 				"enlaceSolicitud": "https://canalempresa.gencat.cat/tramits"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -25907,7 +25960,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Universidad de Salamanca",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -25998,7 +26051,7 @@
 				"dondeSolicitar": "En el Registro General de Entrada del Ayuntamiento de Pollença o en la oficina municipal del Port de Pollença.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-20",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -26096,7 +26149,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ministerio de Cultura",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -26205,7 +26258,7 @@
 				"dondeSolicitar": "A través del registro electrónico de la Diputación Provincial de Soria o en cualquiera de los registros oficiales previstos por ley",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -26293,7 +26346,7 @@
 				"dondeSolicitar": "A través de la aplicación telemática en la página web de la Universidad de Oviedo.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -26368,7 +26421,7 @@
 				"dondeSolicitar": null,
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"alta": "2026-11-17",
 			"iaModelo": "gemini-3.6-flash"
 		},
@@ -26461,7 +26514,7 @@
 				"dondeSolicitar": "En la Sede electrónica de la Generalitat de Catalunya.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -26575,7 +26628,7 @@
 				"dondeSolicitar": "En la sede electrónica del Gobierno de Canarias.",
 				"enlaceSolicitud": "https://sede.gobiernodecanarias.org/sede/tramites/11005"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -26680,7 +26733,7 @@
 				"dondeSolicitar": "En el Registro General del Ayuntamiento de Boltaña o en su sede electrónica.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -26774,7 +26827,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de San Fernando (obligatorio para personas jurídicas) o a través del Registro Electrónico General.",
 				"enlaceSolicitud": "https://sede.sanfernando.es/Visor.asp?hidOptNav=90"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -26873,7 +26926,7 @@
 				"dondeSolicitar": "Prioritariamente a través de la sede electrónica del Ayuntamiento de Cabezón de la Sal.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -26969,7 +27022,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Utrera.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -27057,7 +27110,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Torrejón de Ardoz o por registro administrativo general",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.7-flash"
 		},
 		{
@@ -27166,7 +27219,7 @@
 				"dondeSolicitar": "En la sede del Consejo Insular de Aguas de La Palma (Avenida Marítima 34, Santa Cruz de La Palma) o en los registros descentralizados del Cabildo Insular de La Palma.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -27264,7 +27317,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Junta de Comunidades de Castilla-La Mancha.",
 				"enlaceSolicitud": "https://www.jccm.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -27412,7 +27465,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Almatret",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -27501,7 +27554,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Pozuelo de Alarcón",
 				"enlaceSolicitud": "https://sede.pozuelodealarcon.es/sede/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -27603,7 +27656,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat Valenciana.",
 				"enlaceSolicitud": "http://www.gva.es/es/inicio/procedimientos?id_proc=274"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -27703,7 +27756,7 @@
 				"dondeSolicitar": "En la Sede Electrónica del Ayuntamiento de Santiago del Teide.",
 				"enlaceSolicitud": "https://sede.santiagodelteide.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"cambios": [
 				{
 					"fecha": "2026-11-13",
@@ -27888,7 +27941,7 @@
 				"dondeSolicitar": "En la web de Fomento de San Sebastián",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -27990,7 +28043,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de Tenerife o presencialmente en sus registros para personas físicas.",
 				"enlaceSolicitud": "https://sede.tenerife.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash"
 		},
 		{
@@ -28081,7 +28134,7 @@
 				"dondeSolicitar": "En la Sede electrónica",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
 				{
@@ -28203,7 +28256,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Diputación de León.",
 				"enlaceSolicitud": "https://sede.dipuleon.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash"
 		},
 		{
@@ -28378,7 +28431,7 @@
 				"dondeSolicitar": "En la secretaría técnica del Ayuntamiento de O Carballiño (Plaza Mayor 1, 32500 O Carballiño, Ourense)",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -28467,7 +28520,7 @@
 				"dondeSolicitar": "En la plataforma de subvenciones de la Sede electrónica de la Diputació de Girona",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cierreDescartado": {
 				"fecha": "2027-01-29",
@@ -28627,7 +28680,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración de la Junta de Comunidades de Castilla-La Mancha.",
 				"enlaceSolicitud": "https://www.jccm.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
 				{
@@ -28737,7 +28790,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Comunidad Autónoma de las Illes Balears",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -28829,7 +28882,7 @@
 				"dondeSolicitar": "En el Registro de Entrada General o en la sede electrónica del Ayuntamiento de Aguilar de la Frontera",
 				"enlaceSolicitud": "https://sede.eprinsa.es/aguilar/tramites"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -28993,7 +29046,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Cámara de Comercio de la Bahía de Algeciras.",
 				"enlaceSolicitud": "https://sede.camara.es/sede/campo-gibraltar"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -29107,7 +29160,7 @@
 				"dondeSolicitar": "En la sede electrónica del CDTI",
 				"enlaceSolicitud": "https://sede.cdti.gob.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -29215,7 +29268,7 @@
 				"dondeSolicitar": "En la sede electrónica o en el Registro General del Excmo. Ayuntamiento de Gibraleón.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -29301,7 +29354,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Andújar.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -29411,7 +29464,7 @@
 				"dondeSolicitar": "En la Sede electrónica de la Diputación de León o en su Registro General.",
 				"enlaceSolicitud": "https://sede.dipuleon.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -29519,7 +29572,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Diputación Provincial de León",
 				"enlaceSolicitud": "https://sede.dipuleon.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -29609,7 +29662,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación de Segovia",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -29716,7 +29769,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Provincial de A Coruña a través de la plataforma SUBTEL",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -29814,7 +29867,7 @@
 				"dondeSolicitar": "En la Sede electrónica de la Administración Pública de la Comunidad Autónoma de Aragón.",
 				"enlaceSolicitud": "https://www.aragon.es/tramitador/-/tramite/subvencion-promocion-vino-mercados-terceros-paises/convocatoria-2027-feaga-2028"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -29874,7 +29927,7 @@
 			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941018",
 			"ia": null,
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaIntentos": 3,
 			"iaIntentadoEl": "2026-12-05",
 			"iaError": "no es un PDF (RESOLUCION ALCALDIA cast.docx)"
@@ -29964,7 +30017,7 @@
 				"dondeSolicitar": null,
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash"
 		},
 		{
@@ -30067,7 +30120,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Torrent",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -30169,7 +30222,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Torrent.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash"
 		},
 		{
@@ -30282,7 +30335,7 @@
 				"dondeSolicitar": "A través del Registro electrónico del Ayuntamiento de Palma",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
 				{
@@ -30380,7 +30433,7 @@
 				"dondeSolicitar": "En el Registro de Entrada del Ayuntamiento de Irura o en su sede electrónica",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -30485,7 +30538,7 @@
 				"dondeSolicitar": "En la plataforma SUBTEL a través de la sede electrónica de la Diputación Provincial de A Coruña.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -30603,7 +30656,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Comunidad Autónoma de las Illes Balears (Govern de les Illes Balears), dirigida al FOGAIBA.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -30697,7 +30750,7 @@
 				"dondeSolicitar": "En el Registro del Ayuntamiento de Casas Ibáñez o en la sede electrónica municipal para personas jurídicas.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -30794,7 +30847,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat de Cataluña",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -30899,7 +30952,7 @@
 				"dondeSolicitar": "En el Registro Electrónico General de la Administración Pública de Aragón",
 				"enlaceSolicitud": "https://plan.aragon.es/INAEM/PAS/pasocupadossepe.nsf"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash"
 		},
 		{
@@ -30997,7 +31050,7 @@
 				"dondeSolicitar": "En la Sede electrónica de la Generalitat de Catalunya.",
 				"enlaceSolicitud": "http://tramits.gencat.cat"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -31085,7 +31138,7 @@
 				"dondeSolicitar": "En el Registro de Entrada del Ayuntamiento de Náquera",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -31180,7 +31233,7 @@
 				"dondeSolicitar": "En el Registro Auxiliar de la Concejalía de Educación o en el Registro Electrónico General del Ayuntamiento de Coslada",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash",
 			"cierreDescartado": {
 				"fecha": "2027-02-11",
@@ -31230,7 +31283,7 @@
 			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940577",
 			"ia": null,
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"cambios": [
 				{
 					"fecha": "2026-11-07",
@@ -31337,7 +31390,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Foral de Bizkaia",
 				"enlaceSolicitud": "https://www.ebizkaia.eus/es/inicio"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -31436,7 +31489,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Diputación Foral de Bizkaia",
 				"enlaceSolicitud": "https://www.ebizkaia.eus/es/inicio"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -31538,7 +31591,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de San Fernando.",
 				"enlaceSolicitud": "https://sede.sanfernando.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -31658,7 +31711,7 @@
 				"dondeSolicitar": "En el registro telemático del IVACE a través de su página web.",
 				"enlaceSolicitud": "https://www.ivace.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
 				{
@@ -31756,7 +31809,7 @@
 				"dondeSolicitar": "Presencialmente en iGunea o a través del registro electrónico del Ayuntamiento de Beasain",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -31848,7 +31901,7 @@
 				"dondeSolicitar": "En el punto de acceso general electrónico de la Junta de Extremadura.",
 				"enlaceSolicitud": "https://www.juntaex.es/temas/agricultura-ganaderia/gestion-ganadera"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -31944,7 +31997,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Administración Autonómica.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
 				{
@@ -32050,7 +32103,7 @@
 				"dondeSolicitar": "En el Registro General o a través de la sede electrónica del Ayuntamiento de Almería",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -32143,7 +32196,7 @@
 				"dondeSolicitar": "En el Registro General del Ayuntamiento de Almería o a través de su sede electrónica.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -32230,7 +32283,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Tafalla",
 				"enlaceSolicitud": "https://sedeelectronica.tafalla.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -32321,7 +32374,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ministerio para la Transición Ecológica y el Reto Demográfico",
 				"enlaceSolicitud": "https://sede.miteco.gob.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -32426,7 +32479,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo de Tenerife o en sus registros presenciales habilitados para personas físicas.",
 				"enlaceSolicitud": "https://sede.tenerife.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -32507,7 +32560,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración Pública de la Comunidad Autónoma de Canarias",
 				"enlaceSolicitud": "https://sede.gobiernodecanarias.org"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -32614,7 +32667,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración Pública de la Región de Murcia (sede.carm.es), procedimiento número 4709.",
 				"enlaceSolicitud": "https://sede.carm.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -32703,7 +32756,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración Pública de la Comunidad Autónoma de Canarias",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -32793,7 +32846,7 @@
 				"dondeSolicitar": "En el Registro General o en la sede electrónica del Ayuntamiento de Toén",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -32894,7 +32947,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Santa Perpètua de Mogoda o de forma presencial en la OAC",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash",
 			"cierreDescartado": {
 				"fecha": "2026-11-25",
@@ -32999,7 +33052,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Adeje.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -33091,7 +33144,7 @@
 				"dondeSolicitar": "En la Concejalía de Fiestas y Tradiciones Populares (Plaza del Empecinado s/n, Alcalá de Henares)",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -33184,7 +33237,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Santa Perpètua de Mogoda o en la OAC.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cierreDescartado": {
 				"fecha": "2026-11-25",
@@ -33281,7 +33334,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Borja o en la plataforma web de la campaña.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -33378,7 +33431,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Xunta de Galicia.",
 				"enlaceSolicitud": "https://sede.xunta.gal"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -33471,7 +33524,7 @@
 				"dondeSolicitar": "En la plataforma de subvenciones de la Diputató de Girona",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cierreDescartado": {
 				"fecha": "2027-01-29",
@@ -33527,7 +33580,7 @@
 			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939451",
 			"ia": null,
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaIntentos": 4,
 			"iaIntentadoEl": "2026-12-05",
 			"iaError": "no es un PDF (BASES CONCURRENCIA COMPETITIVA PRORRATEADA PARA PRUEBAS DE BTT 2026.docx)"
@@ -33620,7 +33673,7 @@
 				"dondeSolicitar": "A través del programa informático SGACap de la Región de Murcia.",
 				"enlaceSolicitud": "https://sede.carm.es/sgacap"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash"
 		},
 		{
@@ -33725,7 +33778,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat Valenciana.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -33835,7 +33888,7 @@
 				"dondeSolicitar": "En la sede electrónica del Instituto Leonés de Cultura (o en su Registro presencial para autónomos).",
 				"enlaceSolicitud": "https://sede.institutoleonesdecultura.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -33929,7 +33982,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Sagunto",
 				"enlaceSolicitud": "https://aytosagunto.es/sede/es/subvenciones-becas-y-premios/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash",
 			"cambios": [
 				{
@@ -34048,7 +34101,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Ciudad Autónoma de Melilla",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -34161,7 +34214,7 @@
 				"dondeSolicitar": "En la aplicación informática LanF accesible a través de la sede electrónica del Gobierno Vasco",
 				"enlaceSolicitud": "https://www.euskadi.eus/servicios/1272103"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -34207,7 +34260,7 @@
 			],
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939097",
 			"ia": null,
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaIntentos": 4,
 			"iaIntentadoEl": "2026-12-05",
 			"iaError": "no es un PDF (04. PROPORSTA PROVACIÓ DE BASES I CONVOCATÒRIA DEL XXIV CAST. BNS.docx)"
@@ -34304,7 +34357,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Alcoy",
 				"enlaceSolicitud": "https://sedeelectronica.alcoi.org/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -34398,7 +34451,7 @@
 				"dondeSolicitar": "En la plataforma web habilitada para la gestión de los Bonos Consumo Sax",
 				"enlaceSolicitud": "https://bonosconsumosax.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -34507,7 +34560,7 @@
 				"dondeSolicitar": "En la Sede electrónica del Gobierno de Aragón",
 				"enlaceSolicitud": "https://www.aragon.es/tramites"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite",
 			"cambios": [
 				{
@@ -34747,7 +34800,7 @@
 				"dondeSolicitar": "En la sede electrónica del Instituto de Fomento de la Región de Murcia",
 				"enlaceSolicitud": "https://sede.institutofomentomurcia.es/infodirecto"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -34909,7 +34962,7 @@
 				"dondeSolicitar": "En la sede electrónica de ADI Sierra Oeste de Madrid o presencialmente en su Registro de Villa del Prado (solo para personas físicas).",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash",
 			"cambios": [
 				{
@@ -35018,7 +35071,7 @@
 				"dondeSolicitar": "En la sede electrónica del Gobierno de Canarias",
 				"enlaceSolicitud": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/7657"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash"
 		},
 		{
@@ -35113,7 +35166,7 @@
 				"dondeSolicitar": "En el Ayuntamiento de Santanyí",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -35207,7 +35260,7 @@
 				"dondeSolicitar": null,
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -35292,7 +35345,7 @@
 				"dondeSolicitar": "En la página web del Ayuntamiento de Navarrete",
 				"enlaceSolicitud": "https://www.navarrete.es/"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -35404,7 +35457,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Manacor (o registros oficiales presenciales para personas físicas)",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -35499,7 +35552,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Yecla o en el Registro General de Entrada municipal (Plaza Mayor s/n)",
 				"enlaceSolicitud": "https://yecla.sedipualba.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -35595,7 +35648,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Administración del Principado de Asturias",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -35697,7 +35750,7 @@
 				"dondeSolicitar": "En la sede electrónica del Cabildo Insular de El Hierro",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.8-flash"
 		},
 		{
@@ -35788,7 +35841,7 @@
 				"dondeSolicitar": "En la aplicación web de la campaña habilitada por el Ayuntamiento de Cunit y la Cámara de Comercio de Tarragona.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -35883,7 +35936,7 @@
 				"dondeSolicitar": "En la sede electrónica de la Generalitat Valenciana.",
 				"enlaceSolicitud": "https://sede.gva.es/es/proc254"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -35981,7 +36034,7 @@
 				"dondeSolicitar": "En la sede electrónica asociada del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -36122,7 +36175,7 @@
 				"dondeSolicitar": "En la sede electrónica o registros habilitados de la Diputación Provincial de Soria y demás registros previstos en la Ley 39/2015.",
 				"enlaceSolicitud": "https://www.dipsoria.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash",
 			"cambios": [
 				{
@@ -36228,7 +36281,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Los Llanos de Aridane o en cualquiera de los registros de la Ley 39/2015.",
 				"enlaceSolicitud": "https://eadmin.aridane.org"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -36311,7 +36364,7 @@
 				"dondeSolicitar": null,
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash"
 		},
 		{
@@ -36392,7 +36445,7 @@
 				"dondeSolicitar": "En la sede electrónica www.larioja.org desde el catálogo de ayudas a la agricultura del Gobierno de La Rioja.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -36470,7 +36523,7 @@
 				"dondeSolicitar": "En la Sede Electrónica municipal.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -36549,7 +36602,7 @@
 				"dondeSolicitar": "En la sede electrónica y tablón de anuncios del Ayuntamiento de Calafell.",
 				"enlaceSolicitud": "https://tauler.seu-e.cat/inici?idEns=4303790004"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
@@ -36660,7 +36713,7 @@
 				"dondeSolicitar": "En la Sede Electrónica de la Diputación Provincial de Burgos.",
 				"enlaceSolicitud": "https://sede.diputaciondeburgos.es"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -36754,7 +36807,7 @@
 				"dondeSolicitar": "En la Sede Electrónica del Ayuntamiento de Talavera de la Reina.",
 				"enlaceSolicitud": "https://sede.talavera.org"
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -36847,7 +36900,7 @@
 				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Siero.",
 				"enlaceSolicitud": null
 			},
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.5-flash-lite"
 		},
 		{
@@ -36949,7 +37002,7 @@
 			"docs": [
 				1544560
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937934",
@@ -37131,7 +37184,7 @@
 				1544453,
 				1544454
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937889",
@@ -37221,7 +37274,7 @@
 				1544260,
 				1544261
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"cambios": [
 				{
 					"fecha": "2026-11-04",
@@ -37333,7 +37386,7 @@
 				1544139,
 				1544155
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -37411,7 +37464,7 @@
 			"docs": [
 				1544125
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937804",
@@ -37502,7 +37555,7 @@
 				1544060,
 				1544061
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"cierreDescartado": {
 				"fecha": "2027-03-12",
 				"motivo": "no coincide con la de la BDNS (2027-12-31)"
@@ -37591,7 +37644,7 @@
 				1544058,
 				1544059
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937790",
@@ -37698,7 +37751,7 @@
 			"docs": [
 				1544016
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937775",
@@ -37785,7 +37838,7 @@
 				1543991,
 				1543992
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -37873,7 +37926,7 @@
 				1543989,
 				1543990
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937703",
@@ -37971,7 +38024,7 @@
 			"docs": [
 				1543784
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -38059,7 +38112,7 @@
 				1543702,
 				1543703
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937629",
@@ -38153,7 +38206,7 @@
 			"docs": [
 				1543505
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937520",
@@ -38243,7 +38296,7 @@
 			"docs": [
 				1543246
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937464",
@@ -38380,7 +38433,7 @@
 				1543119,
 				1543127
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937440",
@@ -38468,7 +38521,7 @@
 			"docs": [
 				1543088
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937353",
@@ -38587,7 +38640,7 @@
 				1542874,
 				1542878
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937289",
@@ -38678,7 +38731,7 @@
 				1545643,
 				1545644
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"cambios": [
 				{
 					"fecha": "2026-10-29",
@@ -38782,7 +38835,7 @@
 				1542673,
 				1542675
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937192",
@@ -38891,7 +38944,7 @@
 				1542470,
 				1542471
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937108",
@@ -38969,7 +39022,7 @@
 				1542211,
 				1542216
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937046",
@@ -39062,7 +39115,7 @@
 			"docs": [
 				1542025
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "937001",
@@ -39197,7 +39250,7 @@
 				1541834,
 				1541835
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936951",
@@ -39279,7 +39332,7 @@
 				1541713,
 				1541714
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936950",
@@ -39384,7 +39437,7 @@
 				1550165,
 				1550166
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"cambios": [
 				{
 					"fecha": "2026-11-06",
@@ -39493,7 +39546,7 @@
 				1541624,
 				1541625
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936870",
@@ -39586,7 +39639,7 @@
 			"docs": [
 				1541544
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936763",
@@ -39681,7 +39734,7 @@
 				1541308,
 				1541309
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936649",
@@ -39840,7 +39893,7 @@
 				1540967,
 				1553236
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"cambios": [
 				{
 					"fecha": "2026-11-11",
@@ -40006,7 +40059,7 @@
 				1540961,
 				1567855
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"cambios": [
 				{
 					"fecha": "2026-12-03",
@@ -40109,7 +40162,7 @@
 				1540415,
 				1540416
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936454",
@@ -40208,7 +40261,7 @@
 					]
 				}
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936449",
@@ -40298,7 +40351,7 @@
 			"docs": [
 				1540236
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.7-flash"
 		},
 		{
@@ -40410,7 +40463,7 @@
 					]
 				}
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -40497,7 +40550,7 @@
 			"docs": [
 				1540121
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936372",
@@ -40588,7 +40641,7 @@
 				1540028,
 				1540029
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936365",
@@ -40687,7 +40740,7 @@
 				1540021,
 				1540023
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936330",
@@ -40787,7 +40840,7 @@
 				1539938,
 				1539957
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936310",
@@ -40878,7 +40931,7 @@
 				1539893,
 				1539895
 			],
-			"comprobada": "2026-12-12"
+			"comprobada": "2026-12-13"
 		},
 		{
 			"codigo": "936295",
@@ -41057,7 +41110,7 @@
 				1539873,
 				1539874
 			],
-			"comprobada": "2026-12-12",
+			"comprobada": "2026-12-13",
 			"iaModelo": "gemini-3.6-flash"
 		},
 		{
@@ -45522,24 +45575,27 @@
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/935048",
 			"ia": {
 				"categoria": "ayuda",
-				"resumen": "Ayudas para comprar o transformar vehículos tipo taxi adaptados para personas con movilidad reducida.",
-				"paraQuien": "Titulares de licencias de autotaxi y autorizaciones de transporte público interurbano en Cantabria.",
-				"importe": "Hasta el 70% de los costes, con un máximo de 10.000,00 € por negocio.",
+				"resumen": "Ayudas del Gobierno de Cantabria para que taxistas puedan comprar o adaptar vehículos para personas con movilidad reducida (Eurotaxi). La ayuda cubre hasta el 70 % del coste, con un tope de 10.000 euros por vehículo.",
+				"titular": "Ayudas para taxis adaptados a movilidad reducida en Cantabria",
+				"paraQuien": "Taxistas (autónomos o empresas) que tengan licencia municipal de autotaxi en Cantabria y la autorización interurbana VT en alta.",
+				"importe": "Hasta el 70 % de los costes de adquisición o adaptación, con un máximo de 10.000 € por vehículo (presupuesto global de 80.000 €).",
 				"importeMaximo": 10000,
-				"plazo": "Diez días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de Cantabria.",
+				"plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de Cantabria.",
 				"plazoFin": null,
 				"requisitos": [
-					"Tener domicilio fiscal en Cantabria en la fecha de la convocatoria.",
-					"Ser titular de una licencia de autotaxi en un ayuntamiento de Cantabria.",
-					"Ser titular de una autorización de transporte público interurbano para vehículos de turismo en alta.",
-					"Estar al corriente de pagos con Hacienda, la Seguridad Social y obligaciones de reintegro de subvenciones.",
-					"Disponer del vehículo en propiedad.",
-					"El vehículo debe tener una capacidad igual o menor a nueve plazas, incluido el conductor.",
-					"Cumplir los requisitos de accesibilidad de la norma UNE 26494."
+					"Ser persona física con nacionalidad española/UE o residencia legal, o persona jurídica debidamente constituida.",
+					"Tener domicilio fiscal en Cantabria a la fecha de publicación de la convocatoria.",
+					"Tener licencia municipal de autotaxi en un ayuntamiento de Cantabria.",
+					"Tener en alta la autorización de transporte público interurbano (VT) a fecha de publicación.",
+					"Tener el vehículo en propiedad exclusiva y adscrito a la licencia y autorización.",
+					"El vehículo debe tener un máximo de 9 plazas (incluido conductor) y cumplir la norma técnica de accesibilidad UNE 26494.",
+					"Mantener el vehículo adaptado adscrito al servicio durante al menos 5 años.",
+					"Estar al corriente de pagos con Hacienda y la Seguridad Social."
 				],
 				"gastos": [
-					"Modificaciones en las características del vehículo para facilitar el transporte a personas con movilidad reducida.",
-					"Adquisición de un vehículo adaptado."
+					"Compra de vehículos taxi adaptados a personas con movilidad reducida (Eurotaxi).",
+					"Transformación o adaptación técnica del vehículo según la norma UNE 26494.",
+					"Gastos abonados entre el 1 de enero de 2026 y el último día del plazo de solicitudes (el IVA no se subvenciona)."
 				],
 				"condiciones": {
 					"autonomos": "si",
@@ -45550,18 +45606,37 @@
 					"antiguedadMaxMeses": null,
 					"municipio": null
 				},
-				"dudas": "La fecha exacta de fin de plazo depende de la publicación del extracto en el Boletín Oficial de Cantabria.",
-				"titular": "Ayudas para comprar o transformar vehículos tipo taxi adaptados",
+				"dudas": null,
 				"finalidades": [
 					"invertir"
-				]
+				],
+				"comoPedir": [
+					"Descargar y rellenar el modelo oficial de solicitud (Anexo I) disponible en la web de Cantabria.",
+					"Presentar la solicitud y la documentación en el Registro Electrónico Común de Cantabria (obligatorio para sociedades, preferente para autónomos).",
+					"Esperar a la resolución y, una vez notificada la concesión, dispondrás de 10 días hábiles para rechazarla formalmente si no la quieres (si no dices nada, se entiende aceptada)."
+				],
+				"documentacion": [
+					"Formulario oficial de solicitud (Anexo I) firmado.",
+					"Escritura o documento de constitución si el solicitante es una sociedad.",
+					"Poder de representación si se tramita a través de representante.",
+					"Certificado bancario de la cuenta donde ingresar la ayuda a nombre del solicitante.",
+					"Declaración responsable de cumplimiento de requisitos, régimen de minimis y no recibir otras ayudas incompatibles.",
+					"Facturas completas y desglosadas de la compra o adaptación del vehículo.",
+					"Justificantes bancarios del pago de las facturas (transferencias, recibos, etc.) y certificado de cuenta pagadora si es distinta a la de cobro.",
+					"Ficha técnica del vehículo o certificado de ITV donde conste la homologación de la adaptación.",
+					"Copia de la póliza del seguro en vigor con responsabilidad ampliada.",
+					"Certificados de estar al corriente con la AEAT, Agencia Cántabra y TGSS (solo si no autorizas su consulta telemática).",
+					"DNI/NIF del solicitante o representante (solo si te opones a su verificación de identidad)."
+				],
+				"dondeSolicitar": "En el Registro Electrónico Común de la Administración de la Comunidad Autónoma de Cantabria.",
+				"enlaceSolicitud": null
 			},
 			"docs": [
 				1536149,
 				1538756
 			],
 			"comprobada": "2026-12-12",
-			"iaModelo": "gemini-3.5-flash-lite"
+			"iaModelo": "gemini-3.8-flash"
 		},
 		{
 			"codigo": "934996",
@@ -45604,19 +45679,26 @@
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934996",
 			"ia": {
 				"categoria": "ayuda",
-				"resumen": "Convocatoria de bonos de consumo en Barakaldo para fomentar las compras en comercios, hostelería y servicios locales.",
-				"paraQuien": "Establecimientos comerciales, hosteleros y de servicios de Barakaldo con menos de 10 trabajadores.",
-				"importe": "Bonificación de 5 euros por cada compra de un importe mínimo de 15 euros, aportados por Inguralde al establecimiento.",
+				"resumen": "Inguralde pone en marcha la campaña Bonos Barakaldo 2026 para estimular las compras en negocios del municipio. Los clientes obtienen 5 € de descuento por cada compra mínima de 15 € mediante bonos, e Inguralde abona esa diferencia a los establecimientos adheridos tras validar las ventas mediante una aplicación.",
+				"titular": "Bonos al consumo en comercios y hostelería de Barakaldo",
+				"paraQuien": "Comercios, locales de hostelería y negocios de servicios personales de Barakaldo con local a pie de calle y menos de 10 trabajadores.",
+				"importe": "5 € por cada bono canjeado en compras de al menos 15 €. Los bonos se reparten a partes iguales entre todos los establecimientos adheridos.",
 				"importeMaximo": null,
-				"plazo": "El plazo para que los establecimientos soliciten la adhesión es de 4 días naturales a partir del día siguiente a la publicación en el Boletín Oficial de Bizkaia. El plazo máximo para la adquisición y canje de los bonos termina el 14 de noviembre de 2026.",
+				"plazo": "4 días naturales a partir del día siguiente a la publicación de la convocatoria en el Boletín Oficial de Bizkaia.",
 				"plazoFin": null,
 				"requisitos": [
-					"Tener una actividad empresarial en comercio, hostelería o servicios dentro de los epígrafes de IAE admitidos.",
-					"El establecimiento o local abierto al público debe tener menos de 10 personas trabajadoras.",
-					"Estar ubicado en el entorno urbano de Barakaldo, a pie de calle y abierto al público en horario comercial.",
-					"Estar al corriente de obligaciones tributarias con la Diputación Foral de Bizkaia y con la Seguridad Social."
+					"Estar dado de alta en los epígrafes del IAE comerciales, hosteleros o de servicios permitidos en la convocatoria.",
+					"Tener un local abierto al público a pie de calle en el entorno urbano de Barakaldo.",
+					"Contar con menos de 10 personas trabajadoras en el establecimiento.",
+					"Estar al corriente de pagos con la Diputación Foral de Bizkaia y con la Seguridad Social.",
+					"No estar situado en polígonos industriales, parques empresariales o centros comerciales.",
+					"No vender exclusivamente a través de canales digitales.",
+					"En farmacias, aplicar los bonos únicamente a productos de parafarmacia u otros artículos autorizados distintos de medicamentos."
 				],
-				"gastos": [],
+				"gastos": [
+					"Descuento de 5 € en compras o servicios de importe mínimo de 15 € realizados por la clientela",
+					"Productos de parafarmacia y artículos autorizados en farmacias (excluidos medicamentos)"
+				],
 				"condiciones": {
 					"autonomos": "si",
 					"sociedades": "si",
@@ -45626,19 +45708,30 @@
 					"antiguedadMaxMeses": null,
 					"municipio": "Barakaldo"
 				},
-				"dudas": "No se especifica la fecha exacta de publicación en el Boletín Oficial de Bizkaia para calcular el inicio exacto del plazo de adhesión de 4 días naturales.",
-				"titular": "Bonos de consumo para fomentar las compras en comercios locales",
-				"finalidades": []
+				"dudas": "El plazo de 4 días naturales para adherirse depende de la fecha en que se publique el anuncio en el Boletín Oficial de Bizkaia.",
+				"finalidades": [],
+				"comoPedir": [
+					"Presenta la solicitud de adhesión a través de la plataforma digital de la campaña o en la sede electrónica municipal.",
+					"Aporta el formulario de solicitud y el NIF o CIF del negocio.",
+					"Si tu solicitud resulta aprobada, presenta la hoja de datos a terceros cuando te la soliciten.",
+					"Coloca los materiales publicitarios oficiales en un lugar visible del local y en tus redes sociales o web.",
+					"Valida y canjea los bonos en el momento de la compra a través de la aplicación móvil registrando el DNI del cliente.",
+					"Emite factura simplificada oficial que refleje el descuento del bono y adjúntala en la aplicación para cobrar los bonos."
+				],
+				"documentacion": [
+					"Instancia de solicitud de adhesión debidamente cumplimentada",
+					"NIF o CIF de la empresa o titular",
+					"Hoja de datos a terceros (se solicitará tras validar la adhesión)",
+					"Factura simplificada oficial asociada a cada bono canjeado que refleje el pago con bono"
+				],
+				"dondeSolicitar": "A través de la plataforma digital que se habilite para la campaña, en la sede electrónica del Ayuntamiento de Barakaldo o en la web de Inguralde.",
+				"enlaceSolicitud": "https://www.barakaldo.eus/OficinaVirtualBarakaldo/"
 			},
 			"docs": [
 				1536016
 			],
 			"comprobada": "2026-12-12",
-			"iaModelo": "gemini-3.5-flash-lite",
-			"cierreDescartado": {
-				"fecha": "2026-11-14",
-				"motivo": "la lectura de las bases tiene dudas sobre el plazo"
-			}
+			"iaModelo": "gemini-3.8-flash"
 		},
 		{
 			"codigo": "934908",
@@ -45680,29 +45773,31 @@
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934908",
 			"ia": {
 				"categoria": "ayuda",
-				"resumen": "Ayudas destinadas a bodegas de la Región de Murcia que pertenezcan a una de las tres rutas del vino (Bullas, Jumilla y Yecla) para la implantación o mejora de instalaciones de alojamiento turístico.",
-				"paraQuien": "Propietarios o arrendatarios de bodegas que pertenezcan a alguna de las tres Rutas del Vino de la Región de Murcia (Bullas, Jumilla y Yecla).",
-				"importe": "El 100% de la solicitud, con un máximo de 125.000,00 euros por proyecto subvencionable, dentro de un presupuesto total de 500.000,00 euros.",
+				"resumen": "Ayudas de la Región de Murcia destinadas a bodegas adheridas a las Rutas del Vino de Bullas, Jumilla o Yecla para financiar la construcción, reforma o equipamiento de nuevos alojamientos turísticos vinculados a experiencias enoturísticas.",
+				"titular": "Ayudas para crear alojamientos en bodegas de Murcia",
+				"paraQuien": "Personas físicas o jurídicas, cooperativas y comunidades de bienes propietarias o arrendatarias de bodegas pertenecientes a las Rutas del Vino de Bullas, Jumilla o Yecla dentro de la Región de Murcia.",
+				"importe": "Hasta el 100 % del presupuesto solicitado, con un máximo de 125.000 € por proyecto.",
 				"importeMaximo": 125000,
-				"plazo": "20 días hábiles a contar desde el día siguiente al de la publicación del extracto de la Orden en el Boletín Oficial de la Región de Murcia.",
+				"plazo": "20 días hábiles a contar desde el día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Región de Murcia (BORM).",
 				"plazoFin": null,
 				"requisitos": [
-					"Pertenecer a una de las tres Rutas del Vino de la Región de Murcia: Yecla, Bullas o Jumilla.",
-					"Ser propietario o arrendatario con contrato vigente de una bodega dentro del ámbito de acción en la Región de Murcia.",
-					"Hallarse al corriente en el cumplimiento de obligaciones tributarias con la Agencia Tributaria de la Región de Murcia.",
-					"Estar al corriente en obligaciones tributarias frente a la Agencia Estatal de Administración Tributaria.",
-					"Encontrarse al corriente en el cumplimiento de obligaciones ante la Seguridad Social.",
-					"Hallarse al corriente de pago de obligaciones por reintegro de subvenciones.",
-					"No encontrarse en situación de crisis ni sujeto a una orden de recuperación pendiente de ayudas."
+					"Ser titular o arrendataria de una bodega perteneciente a alguna de las tres Rutas del Vino (Bullas, Jumilla o Yecla) en la Región de Murcia.",
+					"Si se es arrendatario, tener contrato vigente con facultad expresa o autorización del propietario para hacer las obras.",
+					"El nuevo alojamiento debe ubicarse en el edificio principal de la bodega o en un anexo complementario y contiguo.",
+					"Vincular el alojamiento a experiencias enoturísticas (catas, visitas guiadas, showcooking, etc.).",
+					"Estar al corriente de pagos con la Agencia Tributaria de Murcia, la AEAT y la Seguridad Social.",
+					"No estar en situación de crisis ni tener deudas por reintegro de subvenciones.",
+					"Iniciar las obras e inversiones con posterioridad a la presentación de la solicitud (salvo proyectos o memorias previas).",
+					"Mantener la actividad y el destino del bien durante al menos 5 años (bienes inscribibles) o 2 años (no inscribibles)."
 				],
 				"gastos": [
-					"Costes de la redacción de los proyectos técnicos relacionados con las actuaciones objeto de ayuda.",
-					"Gastos de elaboración del proyecto de obra hasta el 5% de la inversión subvencionable, con el límite máximo de 5.000 euros.",
-					"Costes de la dirección facultativa de las actuaciones.",
-					"Costes de ejecución de las obras y/o instalaciones.",
-					"Inversión en mobiliario, equipos y materiales efectuada.",
-					"Costes de gestión de la solicitud de la ayuda con un límite máximo del 5% del importe de la ayuda o 3.000 euros por expediente.",
-					"Costes de gestión de la justificación hasta un límite global del 7% del importe de la ayuda o 7.000 euros por expediente."
+					"Construcción, reforma, instalación o ampliación de infraestructuras para nuevas plazas de alojamiento.",
+					"Adaptación o reconversión de espacios existentes para alojamiento turístico.",
+					"Mobiliario, equipos y materiales para las nuevas unidades de alojamiento (no cubre menaje ni adornos/decoración).",
+					"Redacción de proyectos técnicos y elaboración del proyecto de obra (máximo 5 % de la inversión y tope de 5.000 €).",
+					"Dirección facultativa de las obras.",
+					"Gestión administrativa y de solicitud de la ayuda (máximo 5 % de la ayuda solicitada y tope de 3.000 €).",
+					"Costes de justificación, control y auditoría (máximo 7 % de la ayuda solicitada y tope de 7.000 €)."
 				],
 				"condiciones": {
 					"autonomos": "si",
@@ -45713,17 +45808,40 @@
 					"antiguedadMaxMeses": null,
 					"municipio": null
 				},
-				"dudas": "No se especifica la fecha exacta de publicación en el BORM, por lo que no se puede calcular la fecha límite exacta de cierre del plazo de solicitud.",
-				"titular": "Ayudas para la mejora de instalaciones de alojamiento turístico",
+				"dudas": null,
 				"finalidades": [
-					"invertir"
-				]
+					"invertir",
+					"local"
+				],
+				"comoPedir": [
+					"Acceder a la sede electrónica de la Región de Murcia (sede.carm.es) buscando el procedimiento 4729.",
+					"Descargar y rellenar el formulario de solicitud normalizado.",
+					"Reunir la memoria técnica o proyecto, presupuestos y demás documentos requeridos.",
+					"Firmar electrónicamente y presentar la solicitud por registro telemático antes de que venza el plazo.",
+					"Si la Administración requiere subsanar deficiencias, responder en un plazo de 10 días."
+				],
+				"documentacion": [
+					"Formulario oficial de solicitud normalizado (procedimiento 4729).",
+					"DNI/NIE del solicitante (o tarjeta de identificación fiscal si es persona jurídica o entidad).",
+					"Escritura de constitución y estatutos inscritos (o contrato privado de constitución en el caso de comunidades de bienes).",
+					"Acreditación de la representación legal si se actúa a través de representante.",
+					"Documento oficial que acredite la pertenencia de la bodega a alguna de las tres Rutas del Vino.",
+					"Título de propiedad del inmueble (nota simple, certificado catastral) o contrato de arrendamiento con autorización de obra.",
+					"Declaración responsable de cumplimiento de requisitos generales y de no tener prohibición para recibir ayudas.",
+					"Informe justificativo con la descripción del proyecto, detalle de costes y cuantía solicitada.",
+					"Proyecto o memoria técnica con planos de localización, calidades, fotos del estado actual y detalle de equipamiento.",
+					"Presupuestos desglosados de ejecución (y tres ofertas previas de distintos proveedores si supera el contrato menor).",
+					"Certificado bancario con el número de cuenta donde ingresar la subvención.",
+					"Declaración responsable de cumplimiento de plazos de pago a proveedores si la ayuda solicitada supera 30.000 €."
+				],
+				"dondeSolicitar": "En la sede electrónica de la Comunidad Autónoma de la Región de Murcia (sede.carm.es), a través de la Guía de Procedimientos y Servicios (procedimiento 4729).",
+				"enlaceSolicitud": "https://sede.carm.es"
 			},
 			"docs": [
 				1536690
 			],
 			"comprobada": "2026-12-12",
-			"iaModelo": "gemini-3.5-flash-lite"
+			"iaModelo": "gemini-3.7-flash"
 		},
 		{
 			"codigo": "934873",
@@ -45765,45 +45883,67 @@
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934873",
 			"ia": {
 				"categoria": "ayuda",
-				"resumen": "Subvención para profesionales del taxi con vehículos adaptados a personas con movilidad reducida para cubrir parte de sus mayores gastos corrientes.",
-				"paraQuien": "Titulares de una licencia municipal de auto taxi en Almería con un vehículo adaptado.",
-				"importe": "Hasta 7.008,00 € por vehículo, sin superar el 49% del coste justificado.",
+				"resumen": "Subvenciones del Ayuntamiento de Almería para compensar el sobrecoste de explotación que asumen los taxistas con vehículos adaptados a personas con movilidad reducida (PMR). Cubre gastos corrientes como carburante, mantenimiento y seguro.",
+				"titular": "Ayudas a los gastos de taxis adaptados en Almería",
+				"paraQuien": "Taxistas titulares de licencia municipal en Almería con vehículo adaptado para personas con movilidad reducida en activo.",
+				"importe": "Reparto a partes iguales entre las solicitudes admitidas, hasta 7.008 € por taxi (máximo el 49 % del gasto justificado). Presupuesto total: 50.000 €.",
 				"importeMaximo": 7008,
-				"plazo": "10 días hábiles a contar desde el día siguiente al de la publicación del extracto en el Boletín Oficial de la Provincia de Almería.",
+				"plazo": "10 días hábiles a contar desde el día siguiente a la publicación del extracto en el Boletín Oficial de la Provincia de Almería.",
 				"plazoFin": null,
 				"requisitos": [
-					"Ser titular de una licencia municipal de auto taxi otorgada por el Ayuntamiento de Almería.",
-					"Estar en activo desempeñando el servicio con carácter habitual y permanente.",
-					"Disponer de un vehículo adaptado a personas con movilidad reducida adscrito a la licencia.",
-					"Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
-					"No tener sanciones pecuniarias pendientes de pago por infracciones de transportes."
+					"Tener licencia municipal de taxi concedida por el Ayuntamiento de Almería.",
+					"Estar en activo prestando el servicio de manera habitual y permanente.",
+					"Tener adscrito a la licencia un vehículo adaptado a personas con movilidad reducida homologado.",
+					"Estar de alta en el RETA (autónomos) en transporte de taxi y en el IAE.",
+					"Estar al corriente de pagos con Hacienda, la Seguridad Social y el Ayuntamiento de Almería.",
+					"No tener multas o sanciones pendientes de pago en materia de transportes.",
+					"Mantener el vehículo adaptado adscrito a la licencia al menos 12 meses tras la concesión.",
+					"Llevar pegada en el salpicadero la etiqueta identificativa de Almería Accesible durante 4 años."
 				],
 				"gastos": [
-					"Combustible",
-					"Mantenimiento",
-					"Prima del seguro obligatorio",
-					"Demás gastos corrientes del vehículo adaptado"
+					"Combustible del vehículo adaptado durante 2026.",
+					"Mantenimiento del vehículo adaptado durante 2026.",
+					"Prima del seguro obligatorio correspondiente al año 2026.",
+					"Otros gastos corrientes de explotación del taxi adaptado durante 2026."
 				],
 				"condiciones": {
 					"autonomos": "si",
-					"sociedades": "no_consta",
+					"sociedades": "no",
 					"emprendedores": "no",
 					"maxEmpleados": null,
 					"antiguedadMinMeses": null,
 					"antiguedadMaxMeses": null,
 					"municipio": "Almería"
 				},
-				"dudas": "La fecha exacta de publicación en el Boletín Oficial de la Provincia no aparece en el texto, por lo que no se puede calcular el día exacto de cierre del plazo.",
-				"titular": "Subvención para cubrir gastos corrientes de taxis adaptados",
+				"dudas": null,
 				"finalidades": [
 					"liquidez"
-				]
+				],
+				"comoPedir": [
+					"Rellena el modelo de solicitud (Anexo I) junto con la documentación requerida.",
+					"Presenta la solicitud telemáticamente a través de la sede electrónica municipal o Red Sara.",
+					"También puedes entregarla presencialmente en el Registro General del Ayuntamiento con cita previa.",
+					"Si te requieren subsanar algún fallo o documento, dispondrás de 10 días hábiles para hacerlo."
+				],
+				"documentacion": [
+					"Copia del DNI.",
+					"Acreditación de alta en el RETA en la categoría de transporte de taxi.",
+					"Alta censal en el Impuesto de Actividades Económicas (IAE).",
+					"Modelo de solicitud debidamente cumplimentado (Anexo I).",
+					"Declaración responsable (Anexo III).",
+					"Certificados de estar al corriente con la Seguridad Social, la Agencia Tributaria estatal y la autonómica.",
+					"Informe de la Junta de Andalucía de no tener sanciones pendientes por infracciones de transporte.",
+					"Documento de alta de acreedores con fotocopia del NIF y certificado bancario de titularidad.",
+					"Copia de la tarjeta de transporte interurbano concedida por la Junta de Andalucía."
+				],
+				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Almería o presencialmente en su Registro General (con cita previa).",
+				"enlaceSolicitud": null
 			},
 			"docs": [
 				1535745
 			],
 			"comprobada": "2026-12-12",
-			"iaModelo": "gemini-3.5-flash-lite"
+			"iaModelo": "gemini-3.8-flash"
 		},
 		{
 			"codigo": "934777",
@@ -45846,23 +45986,26 @@
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934777",
 			"ia": {
 				"categoria": "ayuda",
-				"resumen": "Ayudas para instalaciones fotovoltaicas de autoconsumo individual o participación en sistemas de autoconsumo colectivo en Ontinyent.",
-				"paraQuien": "Personas físicas empadronadas en Ontinyent y personas jurídicas con domicilio social y/o de la actividad en Ontinyent, así como agrupaciones y comunidades de bienes.",
-				"importe": "300 euros por kWp instalado o participado, con un máximo de 3 kWp y un límite de 900 euros por solicitud, sin superar el 50% del coste total de los gastos.",
+				"resumen": "Ayudas del Ayuntamiento de Ontinyent para compensar los gastos ya realizados y pagados en instalaciones fotovoltaicas de autoconsumo individual o por participar en sistemas de autoconsumo colectivo puestas en marcha entre julio de 2025 y junio de 2026.",
+				"titular": "Ayudas para placas solares y autoconsumo en Ontinyent",
+				"paraQuien": "Personas físicas empadronadas en Ontinyent, así como empresas, autónomos y comunidades de bienes con domicilio social o de actividad en el municipio.",
+				"importe": "300 € por kWp instalado o participado, con un límite del 50 % del coste y un máximo de 900 € por solicitud.",
 				"importeMaximo": 900,
-				"plazo": "Desde el día siguiente a la publicación del extracto de la convocatoria en el BOP de Valencia hasta 30 días naturales.",
+				"plazo": "30 días naturales a contar desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial de la Provincia.",
 				"plazoFin": null,
 				"requisitos": [
-					"Estar empadronado en Ontinyent o tener el domicilio social y/o de la actividad radicado en Ontinyent.",
-					"Haber ejecutado la instalación entre el 1 de julio de 2025 y el 30 de junio de 2026.",
-					"Obtener un mínimo de 10 puntos en la valoración.",
-					"Estar al corriente de las obligaciones tributarias y con la Seguridad Social y con el Ayuntamiento.",
-					"Mantener la instalación en la vivienda o edificio por un periodo mínimo de diez años.",
-					"Destinar los bienes subvencionados al fin concreto durante diez años."
+					"Las empresas y negocios deben tener el domicilio social o el domicilio de la actividad en Ontinyent.",
+					"Las personas físicas deben estar empadronadas en Ontinyent antes de la fecha de publicación de la convocatoria.",
+					"Haber ejecutado y puesto en funcionamiento la instalación entre el 1 de julio de 2025 y el 30 de junio de 2026.",
+					"En autoconsumo individual, la potencia instalada debe ser inferior a 7 kWp.",
+					"En autoconsumo colectivo, la comunidad energética debe atender al menos 3 CUPS.",
+					"Mantener la instalación en el inmueble o la participación en el autoconsumo colectivo durante un mínimo de 10 años.",
+					"Ser propietario de la instalación (no se admite leasing, renting ni otras fórmulas de arrendamiento).",
+					"Estar al corriente de las obligaciones tributarias con la Agencia Tributaria, la Seguridad Social y el Ayuntamiento."
 				],
 				"gastos": [
-					"Gastos realizados y pagados para instalaciones de autoconsumo individual de potencia inferior a 7 kWp.",
-					"Gastos realizados y pagados para participaciones en autoconsumos colectivos."
+					"Instalaciones fotovoltaicas de autoconsumo individual con potencia inferior a 7 kWp.",
+					"Cuotas o participaciones en sistemas de autoconsumo colectivo o comunidades energéticas locales."
 				],
 				"condiciones": {
 					"autonomos": "si",
@@ -45873,18 +46016,38 @@
 					"antiguedadMaxMeses": null,
 					"municipio": "Ontinyent"
 				},
-				"dudas": "La fecha exacta de fin de plazo no se puede calcular porque depende de una publicación en el BOP cuya fecha concreta no aparece en el texto.",
-				"titular": "Ayudas para instalaciones fotovoltaicas de autoconsumo",
+				"dudas": null,
 				"finalidades": [
-					"energia"
-				]
+					"energia",
+					"invertir"
+				],
+				"comoPedir": [
+					"Si eres persona jurídica, debes tramitarla obligatoriamente por internet a través de la sede electrónica municipal.",
+					"Si eres persona física, puedes presentarla por internet o de forma presencial en el Registro General de Entrada del Ayuntamiento.",
+					"Presenta la solicitud oficial junto con toda la documentación técnica y justificativa, ya que la obra y el pago deben estar hechos previamente."
+				],
+				"documentacion": [
+					"Copia del DNI si eres persona física y presentas en papel.",
+					"Formulario de solicitud oficial debidamente rellenado.",
+					"Memoria técnica firmada por técnico competente o instalador autorizado con características, CUPS y valoración económica.",
+					"Resumen con la simulación de la instalación y la estimación de ahorro energético.",
+					"Facturas completas del coste total de la actuación.",
+					"Relación de gastos justificados en modelo normalizado con declaración responsable.",
+					"Justificantes bancarios de pago de al menos el 50 % del gasto realizado.",
+					"Certificado de instalación eléctrica (CIE) firmado por instalador autorizado.",
+					"Declaración de otras subvenciones solicitadas o concedidas para la misma actuación.",
+					"Declaración jurada de estar al corriente con Hacienda y Seguridad Social (o certificados si no se autoriza la consulta).",
+					"Certificado de titularidad bancaria (o modelo de mantenimiento de terceros en papel)."
+				],
+				"dondeSolicitar": "En la sede electrónica del Ayuntamiento de Ontinyent (o en el Registro General de Entrada para personas físicas).",
+				"enlaceSolicitud": "https://ontinyent.sedipualba.es/"
 			},
 			"docs": [
 				1536189,
 				1536190
 			],
 			"comprobada": "2026-12-12",
-			"iaModelo": "gemini-3.5-flash-lite"
+			"iaModelo": "gemini-3.8-flash"
 		},
 		{
 			"codigo": "934765",
@@ -45928,43 +46091,54 @@
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934765",
 			"ia": {
 				"categoria": "ayuda",
-				"resumen": "Ayuda económica para compensar a los pescadores de artes menores del sur de Cataluña por las pérdidas y daños causados en su actividad pesquera durante 2024 debido a la interacción con delfines mulares.",
-				"paraQuien": "Armadores de pesca profesional con artes menores que faenen en aguas interiores del sur de Cataluña en zonas donde convive el delfín mular.",
-				"importe": "Presupuesto total de 110.000 € a prorratear; cubre hasta el 100 % de los daños calculados por módulos en la normativa reguladora.",
+				"resumen": "Ayudas para armadores de pesca profesional de artes menores del sur de Cataluña para compensar las pérdidas y daños causados en su actividad durante el año 2024 por la interacción con el delfín mular.",
+				"titular": "Ayudas por daños del delfín mular en el sur de Cataluña",
+				"paraQuien": "Armadores de pesca profesional con artes menores que faenen en aguas interiores del sur de Cataluña en zonas donde habita el delfín mular.",
+				"importe": "Presupuesto total de 110.000,00 €. La ayuda puede cubrir hasta el 100 % de los daños calculados según los módulos oficiales.",
 				"importeMaximo": null,
-				"plazo": "Un mes a contar desde el día siguiente a la publicación de la resolución en el Diari Oficial de la Generalitat de Catalunya (DOGC).",
+				"plazo": "Un mes a contar desde el día siguiente al de la publicación de la convocatoria en el Diari Oficial de la Generalitat de Catalunya.",
 				"plazoFin": null,
 				"requisitos": [
 					"Ser armador de pesca profesional con artes menores.",
-					"Faenar en las aguas interiores del sur de Cataluña en zonas de convivencia con el delfín mular.",
-					"Haber sufrido daños, cambios operativos o reducción de capturas durante el año 2024 por interacción con estos cetáceos.",
-					"Presentar el rol de la embarcación.",
-					"Cumplir con las condiciones establecidas en las bases de la Orden ACC/193/2024."
+					"Faenar en aguas interiores del sur de Cataluña en zonas con presencia del delfín mular.",
+					"Haber sufrido daños o pérdidas de capturas en la actividad pesquera durante el año 2024 por interacciones con el delfín mular.",
+					"Cumplir con las bases reguladoras de la ayuda."
 				],
 				"gastos": [
-					"Compensación por los daños y pérdidas sufridas en la pesca durante el año 2024 derivados de la presencia de delfines mulares."
+					"Daños y perjuicios causados a la actividad pesquera por la convivencia con el delfín mular en 2024."
 				],
 				"condiciones": {
 					"autonomos": "si",
-					"sociedades": "no_consta",
+					"sociedades": "si",
 					"emprendedores": "no",
 					"maxEmpleados": null,
 					"antiguedadMinMeses": null,
 					"antiguedadMaxMeses": null,
 					"municipio": null
 				},
-				"dudas": "El cálculo del importe individual exacto y varios requisitos de acceso se remiten a las bases reguladoras de la Orden ACC/193/2024 y no aparecen detallados en la resolución.",
-				"titular": "Ayuda para compensar pérdidas a pescadores de artes menores",
+				"dudas": "El cálculo del importe exacto por embarcación depende de los módulos fijados en la Orden TER/168/2025.",
 				"finalidades": [
 					"liquidez"
-				]
+				],
+				"comoPedir": [
+					"Acceder a los modelos oficiales en la Sede electrónica de la Generalitat de Catalunya.",
+					"Presentar la solicitud y la documentación exigida de forma telemática.",
+					"Si se trata de una persona física no obligada a relacionarse por medios electrónicos, se puede tramitar de forma presencial en las oficinas de atención ciudadana."
+				],
+				"documentacion": [
+					"Rol de la embarcación.",
+					"Declaración responsable anexa a la solicitud.",
+					"Certificados acreditativos necesarios solo si la persona solicitante se opone a que la Administración los consulte de oficio."
+				],
+				"dondeSolicitar": "En la Sede electrónica de la Generalitat de Catalunya o en las oficinas de atención ciudadana.",
+				"enlaceSolicitud": null
 			},
 			"docs": [
 				1546837,
 				1546838
 			],
 			"comprobada": "2026-12-12",
-			"iaModelo": "gemini-3.8-flash",
+			"iaModelo": "gemini-3.6-flash",
 			"cambios": [
 				{
 					"fecha": "2026-10-30",
@@ -46120,41 +46294,66 @@
 			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/934750",
 			"ia": {
 				"categoria": "otro",
-				"resumen": "Bases reguladoras y convocatoria para que los establecimientos comerciales locales de venta al por menor se adhieran al programa de vales municipales de material escolar destinados al alumnado.",
-				"paraQuien": "Personas físicas empresarias y personas jurídicas que dispongan de un establecimiento de venta al por menor abierto al público en el Ayuntamiento de Ortigueira.",
-				"importe": "No se concede una ayuda económica al negocio; el establecimiento cobra el importe real de la venta de material escolar adquirido por las familias mediante vales municipales.",
+				"resumen": "El Ayuntamiento de Ortigueira establece las bases para conceder bonos de material escolar al alumnado de educación infantil, primaria, ESO y FP básica. La ayuda se entrega mediante vales para canjear en comercios minoristas del municipio que estén adheridos al programa.",
+				"titular": "Ayudas para comprar material escolar en Ortigueira",
+				"paraQuien": "Alumnado matriculado en educación infantil (2º ciclo), primaria, ESO o FP básica en centros de Ortigueira y empadronado en el municipio.",
+				"importe": "La cuantía máxima por alumno la fijará cada convocatoria anual.",
 				"importeMaximo": null,
-				"plazo": "La inscripción en el registro de establecimientos adheridos se realiza en el plazo de la convocatoria.",
+				"plazo": "15 días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de A Coruña.",
 				"plazoFin": null,
 				"requisitos": [
-					"Disponer de un local de venta al por menor abierto al público en el término municipal de Ortigueira.",
-					"Estar de alta censual y en el impuesto sobre actividades económicas o exención en una actividad compatible.",
-					"Tener capacidad para emitir facturas o facturas simplificadas detalladas.",
-					"Disponer de cuenta bancaria de su titularidad.",
-					"Tener capacidad y compromiso de relación electrónica con el Ayuntamiento.",
-					"No tener deudas municipales en período ejecutivo, salvo que estén aplazadas, fraccionadas, suspendidas o garantizadas.",
-					"Aceptar íntegramente las obligaciones de las bases y la convocatoria."
+					"Estar empadronado y residir de manera efectiva en el Ayuntamiento de Ortigueira.",
+					"Estar matriculado o haber solicitado plaza en el curso académico correspondiente.",
+					"Cursar 2º ciclo de educación infantil, primaria, ESO o ciclos formativos de grado básico.",
+					"Pertenecer a una unidad familiar cuya renta no supere los límites fijados según el IPREM.",
+					"Estar al corriente de los pagos de reintegro de subvenciones y deudas municipales.",
+					"No haber obtenido otras ayudas que sumadas a esta superen el coste total del material."
 				],
-				"gastos": [],
+				"gastos": [
+					"Cuadernos, blocs, folios y cuadernos de actividades que no sean libros de texto.",
+					"Material de escritura como lápices, bolígrafos, rotuladores, gomas o afiladores.",
+					"Material de dibujo, pintura, geometría, manualidades y tecnología escolar.",
+					"Carpetas, clasificadores, archivadores, fundas, agendas escolares, estuches y mochilas.",
+					"Diccionarios y libros de lectura obligatoria o recomendada que no sean libros de texto.",
+					"Calculadoras básicas no programables requeridas por el centro escolar."
+				],
 				"condiciones": {
-					"autonomos": "si",
-					"sociedades": "si",
+					"autonomos": "no",
+					"sociedades": "no",
 					"emprendedores": "no",
 					"maxEmpleados": null,
 					"antiguedadMinMeses": null,
 					"antiguedadMaxMeses": null,
 					"municipio": "Ortigueira"
 				},
-				"dudas": "El documento detalla las bases para los comercios que quieren cobrar los vales de los clientes, pero no indica una cuantía de subvención directa para el negocio.",
-				"titular": "Vales municipales de material escolar para comercios locales",
-				"finalidades": []
+				"dudas": null,
+				"finalidades": [],
+				"comoPedir": [
+					"Presentar el modelo normalizado presencialmente o a través del registro electrónico municipal.",
+					"Incluir a todos los alumnos de la unidad familiar en una misma solicitud individualizando cada petición.",
+					"Si faltan requisitos o documentos, subsanar la solicitud en el plazo de 10 días hábiles.",
+					"Una vez concedida la ayuda, retirar el bono nominativo emitido por el Ayuntamiento.",
+					"Canjear el bono en los establecimientos comerciales adheridos del municipio."
+				],
+				"documentacion": [
+					"Documento de identificación de la persona beneficiaria y de su representación legal.",
+					"Acreditación de la filiación, tutela, acogimiento o guarda del menor.",
+					"Justificante de matrícula escolar o autorización para su consulta por el Ayuntamiento.",
+					"Documentación acreditativa de la composición de la unidad familiar.",
+					"Autorización expresamente firmada para consultar la renta o presentación de la documentación fiscal.",
+					"Declaración responsable sobre cumplimiento de requisitos, prohibiciones y otras ayudas.",
+					"Título o resolución de familia numerosa, monoparentalidad o discapacidad, si procede.",
+					"Documentación acreditativa de la situación de desempleo de los progenitores, si procede."
+				],
+				"dondeSolicitar": "En el registro presencial o en la sede electrónica del Ayuntamiento de Ortigueira.",
+				"enlaceSolicitud": null
 			},
 			"docs": [
 				1535425,
 				1535426
 			],
 			"comprobada": "2026-12-12",
-			"iaModelo": "gemini-3.5-flash-lite"
+			"iaModelo": "gemini-3.6-flash"
 		},
 		{
 			"codigo": "934685",
@@ -102724,19 +102923,19 @@
 	],
 	"salud": {
 		"recogida": {
-			"fecha": "2026-12-12T21:01:11.599Z",
+			"fecha": "2026-12-13T05:43:47.057Z",
 			"nuevasSinFicha": 0,
-			"fichasComprobadas": 396,
+			"fichasComprobadas": 399,
 			"fichasFallidas": 1
 		},
 		"lectura": {
-			"fecha": "2026-12-12T21:13:28.861Z",
-			"pendientes": 1,
-			"leidas": 0,
+			"fecha": "2026-12-13T05:53:10.395Z",
+			"pendientes": 0,
+			"leidas": 2,
 			"fallidas": 1,
-			"ultimaLectura": "2026-12-12",
+			"ultimaLectura": "2026-12-13",
 			"conError": 18,
-			"completarIntentadas": 15,
+			"completarIntentadas": 7,
 			"completarFallidas": 0,
 			"sinCupoDesde": null
 		}
