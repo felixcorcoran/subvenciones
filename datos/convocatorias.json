@@ -1,6 +1,1025 @@
 {
-	"actualizado": "2026-12-16T07:08:18.750Z",
+	"actualizado": "2026-12-16T16:15:04.465Z",
 	"convocatorias": [
+		{
+			"codigo": "949270",
+			"titulo": "RESOLUCIÓN RECTORAL 312/2026 DE LA UNIVERSIDAD INTERNACIONAL DE\nANDALUCÍA, POR LA QUE SE CONVOCAN, EN EL MARCO DEL PROGRAMA\nAGITACIÓN CIENTÍFICA 2026-2027, AYUDAS A LA CREACIÓN E INVESTIGACIÓN\nDESTINADAS A RESIDENCIAS CIENTÍFICO-ARTÍSTICAS.",
+			"organo": {
+				"nivel1": "OTROS",
+				"nivel2": "UNIVERSIDAD INTERNACIONAL DE ANDALUCÍA",
+				"nivel3": null
+			},
+			"sede": null,
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 18000,
+			"beneficiarios": [
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "N",
+					"nombre": "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "XXXX",
+					"nombre": "TODO EL MUNDO"
+				}
+			],
+			"finalidad": "Cultura",
+			"inicio": "2026-12-23",
+			"fin": null,
+			"textoInicio": "Al día siguiente de su publicación en el BOUNIA",
+			"textoFin": "29 de enero de 2027 a las 14:00h horas",
+			"bases": "https://www.unia.es/bounia",
+			"documento": null,
+			"docs": [],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949270",
+			"ia": null,
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16"
+		},
+		{
+			"codigo": "949208",
+			"titulo": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL INSTITUTO DE LAS INDUSTRIAS CULTURALES Y LAS ARTES DE LA REGIÓN DE MURCIA, POR LA QUE SE CONVOCAN AYUDAS A LA PRODUCCIÓN DE VIDEOCLIPS",
+			"organo": {
+				"nivel1": "AUTONOMICA",
+				"nivel2": "REGIÓN DE MURCIA",
+				"nivel3": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )"
+			},
+			"sede": null,
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 150000,
+			"beneficiarios": [
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "S",
+					"nombre": "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
+				},
+				{
+					"codigo": "P",
+					"nombre": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES62",
+					"nombre": "REGION DE MURCIA"
+				}
+			],
+			"finalidad": "Cultura",
+			"inicio": null,
+			"fin": "2027-03-31",
+			"textoInicio": "A partir del día siguiente a la publicación del extracto de la Resolución de convocatoria en BORM.",
+			"textoFin": null,
+			"bases": "https://www.borm.es/#/home/anuncio/01-06-2016/4818",
+			"documento": {
+				"id": 1577600,
+				"nombre": "01 RES CONV AY PRODUC VIDEOCLIPS 2027 .pdf"
+			},
+			"docs": [
+				1577600
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949208",
+			"ia": {
+				"categoria": "ayuda",
+				"resumen": "Ayudas para financiar los costes de producción, grabación y postproducción de videoclips profesionales que sirvan para promocionar temas musicales de artistas o grupos de la Región de Murcia.",
+				"titular": "Ayudas a la producción de videoclips en Murcia",
+				"paraQuien": "Autónomos y empresas del sector musical o audiovisual con sede fiscal en la Región de Murcia dados de alta en los epígrafes del IAE exigidos.",
+				"importe": "Hasta el 80 % del coste subvencionable, con un máximo de 20.000 € por beneficiario",
+				"importeMaximo": 20000,
+				"plazo": "Desde el día siguiente a la publicación del extracto en el BORM hasta el 31 de marzo de 2027",
+				"plazoFin": "2027-03-31",
+				"requisitos": [
+					"Tener domicilio social y fiscal en la Región de Murcia en la fecha de publicación de la convocatoria",
+					"Tener actividad principal relacionada con el sector musical o audiovisual",
+					"Estar dado de alta a fecha de publicación en los epígrafes del IAE especificados (grupos 031, 032, 033, 034, 961.1, 844 o entre 965.1 y 965.4)",
+					"La obra musical promocionada debe ser original e inédita o publicada como máximo 6 meses antes del 01/01/2027",
+					"La canción no debe haber sido grabada previamente en soportes comerciales",
+					"El artista o grupo musical debe tener su residencia o actividad principal en la Región de Murcia",
+					"La obra musical no puede tener temática infantil, de animación o ir dirigida exclusivamente a menores de 12 años",
+					"Estar al corriente de pagos con Hacienda autonómica, Hacienda estatal y la Seguridad Social"
+				],
+				"gastos": [
+					"Honorarios del equipo técnico y artístico (dirección, producción, cámaras, edición, actores, etc.)",
+					"Alquiler de equipos técnicos (cámaras, iluminación, sonido)",
+					"Localizaciones y permisos de rodaje",
+					"Vestuario, maquillaje y atrezo",
+					"Producción y postproducción (edición, etalonaje, efectos especiales)",
+					"Derechos de autor",
+					"Alojamiento del equipo artístico y técnico",
+					"Informe de auditoría de cuentas (obligatorio para proyectos de más de 10.000 €)",
+					"Trabajos del propio autónomo o personal interno (hasta el 20 % del presupuesto)"
+				],
+				"condiciones": {
+					"autonomos": "si",
+					"sociedades": "si",
+					"emprendedores": "no",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": null,
+				"finalidades": [
+					"exportar"
+				],
+				"comoPedir": [
+					"Entra en la sede electrónica de la Región de Murcia (sede.carm.es)",
+					"Busca el procedimiento '4746 AYUDAS A LA PRODUCCIÓN DE VIDEOCLIPS'",
+					"Rellena el formulario de solicitud (Anexo I) y la declaración responsable (Anexo II)",
+					"Adjunta la memoria técnica del videoclip, el presupuesto y demás documentación obligatoria",
+					"Firma y presenta la solicitud de forma telemática con certificado digital"
+				],
+				"documentacion": [
+					"Formulario de solicitud formalizado (Anexo I)",
+					"Declaración responsable sobre prohibiciones de subvención (Anexo II)",
+					"Escritura de constitución y estatutos inscritos (en caso de sociedades)",
+					"Acreditación del apoderamiento o representación legal",
+					"NIF e identificación de los socios (si es persona jurídica)",
+					"Acreditación de identificación y residencia fiscal",
+					"Certificado de alta en el IAE (si no autorizas su consulta)",
+					"Certificado bancario con el código IBAN a nombre del solicitante",
+					"Certificados de estar al corriente con la AEAT, la CARM y la Seguridad Social (si no autorizas su consulta)",
+					"Proyecto del videoclip en PDF (dossier, tratamiento visual, guion técnico, portfolios del equipo)",
+					"Presupuesto por partidas detallado y presupuestos o facturas proforma de al menos el 50 % del gasto",
+					"Plan de financiación, cronograma de trabajo y cartas de compromiso del equipo artístico y técnico"
+				],
+				"dondeSolicitar": "En la sede electrónica de la Comunidad Autónoma de la Región de Murcia a través del procedimiento 4746",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.8-flash"
+		},
+		{
+			"codigo": "949170",
+			"titulo": "CONVOCATORIA PARTICIPACION CABALGATA DE REYES 2027 AYUNTAMIENTO DE ILLESCAS",
+			"organo": {
+				"nivel1": "LOCAL",
+				"nivel2": "ILLESCAS",
+				"nivel3": "AYUNTAMIENTO DE ILLESCAS"
+			},
+			"sede": null,
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 8000,
+			"beneficiarios": [
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "Q",
+					"nombre": "EDUCACIÓN"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES425",
+					"nombre": "Toledo"
+				}
+			],
+			"finalidad": "Cultura",
+			"inicio": null,
+			"fin": "2026-12-22",
+			"textoInicio": "TRAS PUBLICACION EN BOP TOLEDO",
+			"textoFin": null,
+			"bases": "https://illescas.sedelectronica.es",
+			"documento": {
+				"id": 1577531,
+				"nombre": "20261216_Otros_Convocatoria para la participación  Cabalgata de Reyes - Convocatoria 2027.pdf"
+			},
+			"docs": [
+				1577531
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949170",
+			"ia": {
+				"categoria": "premio",
+				"resumen": "El Ayuntamiento de Illescas convoca premios para premiar la participación y la calidad de las carrozas y comparsas en la Cabalgata de Reyes 2027. Se otorga una cuantía fija por participar y elaborar la carroza, más un extra según los gastos en materiales y el diseño.",
+				"titular": "Premios para la Cabalgata de Reyes 2027 en Illescas",
+				"paraQuien": "Cualquier persona física o jurídica mayor de edad que organice una carroza o comparsa.",
+				"importe": "300 € fijos por participar más hasta 300 € adicionales por calidad (máximo 600 € por carroza o comparsa).",
+				"importeMaximo": 600,
+				"plazo": "Hasta el 22 de diciembre de 2026.",
+				"plazoFin": "2026-12-22",
+				"requisitos": [
+					"Ser mayor de edad (persona física o jurídica).",
+					"Estar al corriente de las obligaciones con Hacienda y la Seguridad Social.",
+					"Participar en el recorrido completo del desfile el 5 de enero de 2027.",
+					"Presentar temática con alusión a la Navidad y sin elementos cortantes ni peligrosos.",
+					"Nombrar una persona responsable y una suplente para coordinar y asistir a reuniones.",
+					"Disponer de seguridad a pie: mínimo 3 personas por lateral cada 6 metros y 2 en la parte trasera.",
+					"No superar el límite de 22 personas dentro de la carroza.",
+					"Los participantes de la carroza deben cursar al menos 1º de Infantil (en comparsas no hay límite)."
+				],
+				"gastos": [
+					"Coste de los materiales adquiridos para elaborar la carroza o comparsa."
+				],
+				"condiciones": {
+					"autonomos": "si",
+					"sociedades": "si",
+					"emprendedores": "no_consta",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": null,
+				"finalidades": [],
+				"comoPedir": [
+					"Presenta la inscripción de forma presencial en el Registro del Ayuntamiento o a través de la sede electrónica.",
+					"Aporta las autorizaciones de todos los participantes a través de la sede electrónica antes del 18 de diciembre de 2026.",
+					"Asiste a las reuniones de coordinación convocadas por la organización.",
+					"Presenta los justificantes de compra de materiales para optar al premio de calidad."
+				],
+				"documentacion": [
+					"Modelo de inscripción y declaración responsable (Anexo I).",
+					"Relación de participantes de la carroza o comparsa (Anexo II).",
+					"Autorización firmada de padres o tutores para menores participantes (Anexo III).",
+					"Tickets de compra de los materiales empleados."
+				],
+				"dondeSolicitar": "De forma presencial en el Registro General del Ayuntamiento de Illescas, en el Edificio Polivalente o a través de su sede electrónica.",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.8-flash"
+		},
+		{
+			"codigo": "949160",
+			"titulo": "AYUDAS AL CONTROL DEL RENDIMIENTO LECHERO EN RUMIANTES",
+			"organo": {
+				"nivel1": "AUTONOMICA",
+				"nivel2": "COMUNIDAD DE MADRID",
+				"nivel3": "CONSEJERÍA DE MEDIO AMBIENTE, AGRICULTURA E INTERIOR"
+			},
+			"sede": null,
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 80000,
+			"beneficiarios": [
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "01.4",
+					"nombre": "Producción ganadera"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES30",
+					"nombre": "COMUNIDAD DE MADRID"
+				}
+			],
+			"finalidad": "Agricultura, Pesca y Alimentación",
+			"inicio": null,
+			"fin": null,
+			"textoInicio": "DÍA SIGUIENTE AL DE LA PUBLICACIÓN DEL EXTRACTO EN BOCM",
+			"textoFin": "UN MES DESDE INICIO PLAZO",
+			"bases": "https://www.boe.es/boe/dias/2023/07/20/pdfs/BOE-A-2023-16725.pdf",
+			"documento": {
+				"id": 1577509,
+				"nombre": "Texto Convocatoria BDNS  Orden 492372026 anonimizada.pdf"
+			},
+			"docs": [
+				1577509,
+				1577510,
+				1577511,
+				1577512
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949160",
+			"ia": {
+				"categoria": "ayuda",
+				"resumen": "Subvenciones dirigidas a entidades de control lechero y asociaciones de criadores para financiar los gastos corrientes derivados de las pruebas de control del rendimiento lechero en ganado bovino, ovino y caprino en la Comunidad de Madrid.",
+				"titular": "Ayudas para el control del rendimiento lechero en Madrid",
+				"paraQuien": "Entidades de control lechero autorizadas por la Comunidad de Madrid, asociaciones de criadores de ganado y entidades públicas.",
+				"importe": "Hasta 20 € por lactación en vacuno y hasta 10 € en ovino y caprino, con un presupuesto total de 80.000 €",
+				"importeMaximo": null,
+				"plazo": "Un mes a contar desde el día siguiente a la publicación del extracto de la convocatoria en el BOCM.",
+				"plazoFin": null,
+				"requisitos": [
+					"Ser entidad de control lechero autorizada en Madrid o asociación de criadores con ganado en la región.",
+					"Tener la condición de PYME.",
+					"No estar considerada empresa en crisis.",
+					"No tener pendiente una orden de recuperación de ayudas de la Unión Europea.",
+					"Las granjas donde se haga el control deben figurar en el Registro de Explotaciones Ganaderas de Madrid.",
+					"Las granjas deben cumplir con los programas sanitarios oficiales y disponer de ordeño mecánico.",
+					"Los animales evaluados deben estar inscritos en el libro genealógico de la raza."
+				],
+				"gastos": [
+					"Gastos corrientes ineludibles para realizar las pruebas de determinación del rendimiento lechero."
+				],
+				"condiciones": {
+					"autonomos": "no_consta",
+					"sociedades": "si",
+					"emprendedores": "no",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": null,
+				"finalidades": [
+					"liquidez"
+				],
+				"comoPedir": [
+					"Acceder al portal de internet de la Comunidad de Madrid (sede.comunidad.madrid).",
+					"Cumplimentar el formulario oficial de solicitud.",
+					"Firmar digitalmente con un certificado electrónico válido.",
+					"Presentar la solicitud y los anexos a través del Registro Electrónico General."
+				],
+				"documentacion": [
+					"NIF del solicitante y representante si no autoriza la consulta de datos.",
+					"Alta y recibo del Impuesto de Actividades Económicas (IAE).",
+					"Certificados de estar al corriente con Hacienda y la Seguridad Social si hay oposición a la consulta.",
+					"Certificado bancario firmado digitalmente que acredite la titularidad de la cuenta.",
+					"Escritura de constitución o estatutos actualizados de la entidad.",
+					"Declaración responsable (anexo II) firmada por los titulares de las explotaciones ganaderas.",
+					"Declaración de otras ayudas o subvenciones solicitadas o recibidas.",
+					"Certificado del acuerdo de la Junta o Asamblea General para pedir la ayuda.",
+					"Previsión técnica de actuaciones y controles a realizar por raza.",
+					"Previsión económica de gastos para el periodo subvencionable."
+				],
+				"dondeSolicitar": "En la sede electrónica de la Comunidad de Madrid a través de su Registro Electrónico General.",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.6-flash"
+		},
+		{
+			"codigo": "949134",
+			"titulo": "Resolución EMT/ /, de de , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa de la Línea 2. Entidades contratantes del Programa Integral Plus para la inserción de personas",
+			"organo": {
+				"nivel1": "AUTONOMICA",
+				"nivel2": "CATALUÑA",
+				"nivel3": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA"
+			},
+			"sede": null,
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 21000000,
+			"beneficiarios": [
+				"GRAN EMPRESA",
+				"PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "78",
+					"nombre": "Actividades relacionadas con el empleo"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES51",
+					"nombre": "CATALUÑA"
+				}
+			],
+			"finalidad": "Fomento del Empleo",
+			"inicio": null,
+			"fin": "2027-08-02",
+			"textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+			"textoFin": null,
+			"bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9518/2113403.pdf",
+			"documento": {
+				"id": 1577451,
+				"nombre": "ES_SOC0292027_Integral_Plus_Linea_2_Anticipada_2027_Resolució definitiva.pdf"
+			},
+			"docs": [
+				1577451,
+				1577452
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949134",
+			"ia": {
+				"categoria": "ayuda",
+				"resumen": "Ayudas del Servicio Público de Empleo de Cataluña dirigidas a empresas y autónomos para financiar contratos indefinidos de personas desempleadas atendidas en el Programa Integral Plus.",
+				"titular": "Ayudas a la contratación indefinida en Cataluña",
+				"paraQuien": "Empresas, personas trabajadoras autónomas, sociedades civiles privadas y entidades sin ánimo de lucro con establecimiento operativo en Cataluña.",
+				"importe": "Módulo mensual de 993,49 € por contrato a jornada completa (mínimo 30 horas semanales) durante un periodo de entre 9 y 12 meses, hasta un máximo de 10 contratos por entidad.",
+				"importeMaximo": 119218.8,
+				"plazo": "Hasta las 15:00 horas del 2 de agosto de 2027, disponiendo de un plazo de 2 meses desde el inicio del contrato de trabajo para presentar la solicitud.",
+				"plazoFin": "2027-08-02",
+				"requisitos": [
+					"Tener establecimiento operativo en Cataluña.",
+					"Ser empresa mercantil, autónomo, sociedad civil privada o entidad sin ánimo de lucro.",
+					"Haber sido seleccionada por una entidad promotora del programa y firmar el convenio de colaboración correspondiente.",
+					"Contratar a personas desempleadas derivadas y seleccionadas por las entidades promotoras de la Línea 1.",
+					"Formalizar contratos indefinidos con una jornada mínima de 30 horas semanales.",
+					"No ser empresa de trabajo temporal, centro especial de empleo ni empresa de inserción.",
+					"No contratar a familiares directos ni a personas con vínculos de dirección, administración o propiedad en la entidad contratante."
+				],
+				"gastos": [
+					"Costes salariales y de Seguridad Social derivados de los contratos de trabajo subvencionados."
+				],
+				"condiciones": {
+					"autonomos": "si",
+					"sociedades": "si",
+					"emprendedores": "no",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": null,
+				"finalidades": [
+					"contratar"
+				],
+				"comoPedir": [
+					"Acceder a la sede electrónica de la Generalitat de Catalunya.",
+					"Buscar el trámite 'Programa Integral Plus. Línea 2. Entidades contratantes. Convocatoria anticipada 2027'.",
+					"Rellenar y enviar el formulario de solicitud telemático.",
+					"Presentar la solicitud en el plazo de dos meses desde el inicio del contrato laboral (o del último contrato si son varios)."
+				],
+				"documentacion": [
+					"Formulario de solicitud con las declaraciones responsables integradas.",
+					"Declaración responsable de no vinculación entre la persona contratada y la empresa contratante.",
+					"Convenio de colaboración firmado con la entidad promotora del programa."
+				],
+				"dondeSolicitar": "En la sede electrónica de la Generalitat de Catalunya",
+				"enlaceSolicitud": "https://web.gencat.cat/es/ciutadania/inici"
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.8-flash"
+		},
+		{
+			"codigo": "949120",
+			"titulo": "Acuerdo de la Junta de Gobierno de 4 de noviembre de 2026, punto 0.1.1., de aprobación de la Convocatoria del XXV Premio a los mejores aceites de oliva virgen extra de la provincia de Málaga, cosecha 2026-2027.",
+			"organo": {
+				"nivel1": "LOCAL",
+				"nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+				"nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+			},
+			"sede": "https://sede.malaga.es/",
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 31350,
+			"beneficiarios": [
+				"GRAN EMPRESA",
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "A",
+					"nombre": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES617",
+					"nombre": "Málaga"
+				}
+			],
+			"finalidad": "Agricultura, Pesca y Alimentación",
+			"inicio": null,
+			"fin": null,
+			"textoInicio": "Desde el día siguiente al de la publicación del extracto de la Convocatoria en el BOPMA",
+			"textoFin": "Diez días hábiles a partir del día siguiente a la publicación de la Convocatoria en el BOPMA",
+			"bases": "https://www.bopmalaga.es/edicto.php?edicto=20240430-01616-2024-00",
+			"documento": {
+				"id": 1577417,
+				"nombre": "20261104 Convocatoria XXV PREMIO ACEITES DE OLIVA VIRGEN 2026-2027.pdf"
+			},
+			"docs": [
+				1577417
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949120",
+			"ia": {
+				"categoria": "premio",
+				"resumen": "La Diputación de Málaga convoca el XXV Premio a los Mejores Aceites de Oliva Virgen Extra de la provincia (cosecha 2026-2027). El galardón consiste en la compra de aceite a las almazaras o empresas ganadoras por hasta 9.500 € por categoría para llevar a cabo acciones promocionales.",
+				"titular": "Premios a los mejores aceites de oliva virgen extra de Málaga",
+				"paraQuien": "Almazaras autorizadas y empresas productoras de aceite de oliva virgen extra con actividad en la provincia de Málaga.",
+				"importe": "Compra de aceite ganador por un valor de hasta 9.500 € por modalidad y 2.850 € por accésit",
+				"importeMaximo": 9500,
+				"plazo": "10 días hábiles contados a partir del día siguiente al de la publicación del extracto de la convocatoria en el Boletín Oficial de la Provincia de Málaga.",
+				"plazoFin": null,
+				"requisitos": [
+					"Estar inscrita en el Registro General Sanitario de Empresas Alimentarias y Alimentos (RGSEAA) y en el Registro de Industria Agroalimentaria de Andalucía (RIA).",
+					"Contar con todas las autorizaciones, licencias y registros sanitarios exigibles.",
+					"No tener resolución firme de retirada de autorización dictada por la Junta de Andalucía.",
+					"Presentar aceites de la cosecha 2026-2027 procedentes de aceitunas recolectadas y molturadas en la provincia de Málaga.",
+					"Proceder de un lote homogéneo precintable de al menos 3.000 litros ubicado en un mismo recinto.",
+					"No estar sancionado en los últimos dos años por infracciones en materia agroalimentaria o discriminación por razón de sexo."
+				],
+				"gastos": [],
+				"condiciones": {
+					"autonomos": "si",
+					"sociedades": "si",
+					"emprendedores": "no",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": null,
+				"finalidades": [],
+				"comoPedir": [
+					"Acceder a la Sede Electrónica de la Diputación de Málaga en el apartado Presentación de Solicitudes Premios Mejores Aceites.",
+					"Rellenar y enviar la solicitud (Anexo I) junto con los anexos II, III y IV.",
+					"Las personas físicas no obligadas a tramitar por internet pueden presentar la solicitud presencialmente en la Oficina de Asistencia en Materia de Registro o por correo postal.",
+					"Permitir la recogida y el precintado de las muestras de aceite por el personal autorizado en las propias instalaciones."
+				],
+				"documentacion": [
+					"Solicitud (Anexo I) por cada aceite que se presente.",
+					"Declaración responsable de no estar incurso en prohibiciones para ser beneficiario (Anexo II).",
+					"Autorización para consultar deudas con la Diputación de Málaga (Anexo III).",
+					"Declaración responsable sobre licencias, registros sanitarios y ausencia de sanciones (Anexo IV).",
+					"Copia del Registro General Sanitario de Empresas Alimentarias y Alimentos (RGSEAA).",
+					"Copia del Registro de Industria Agroalimentaria de Andalucía (RIA).",
+					"Certificados de estar al corriente con la Agencia Tributaria y la Seguridad Social.",
+					"Informe de la TGSS con el número medio de trabajadores del año 2025.",
+					"Acreditación de Plan de Igualdad en empresas con plantilla superior a 50 personas."
+				],
+				"dondeSolicitar": "En la sede electrónica de la Diputación Provincial de Málaga",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.6-flash"
+		},
+		{
+			"codigo": "949103",
+			"titulo": "PROGRAMA DE SUBVENCIONES A LAS AGENCIAS DE VIAJE DE CEUTA PARA INCENTIVAR LA LLEGADA DE TURISTAS A LA CIUDAD\nAUTÓNOMA MEDIANTE LA COMERCIALIZACIÓN DE LA NOVENAA FASE DE LA PROMOCIÓN “CEUTA EMOCIONA”",
+			"organo": {
+				"nivel1": "AUTONOMICA",
+				"nivel2": "CIUDAD AUTÓNOMA DE CEUTA",
+				"nivel3": "SERVICIOS TURÍSTICOS DE CEUTA SLU"
+			},
+			"sede": null,
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 500000,
+			"beneficiarios": [
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "O",
+					"nombre": "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES630",
+					"nombre": "Ceuta"
+				}
+			],
+			"finalidad": "Comercio, Turismo y Pymes",
+			"inicio": "2027-01-01",
+			"fin": "2027-12-31",
+			"textoInicio": null,
+			"textoFin": null,
+			"bases": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1964-diciembre/23018-bocce-extra67-26-12-2025?Itemid=534",
+			"documento": {
+				"id": 1577361,
+				"nombre": "05 ACUERDO CONSEJO DE GOBIERNO.pdf"
+			},
+			"docs": [
+				1577361
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949103",
+			"ia": {
+				"categoria": "ayuda",
+				"resumen": "Subvenciones para agencias de viajes con sede en Ceuta que vendan el paquete turístico «Ceuta emociona», que incluye transporte, alojamiento, experiencias y descuentos en restauración para fomentar el turismo y el consumo local.",
+				"titular": "Ayudas a agencias de viajes para el programa Ceuta Emociona",
+				"paraQuien": "Autónomos y empresas constituidas como agencias de viajes con domicilio social y fiscal en Ceuta dadas de alta antes de marzo de 2020.",
+				"importe": "Presupuesto total de 500.000 € (comisión de venta de 15 € por usuario para las agencias y 110 € en descuentos por paquete)",
+				"importeMaximo": null,
+				"plazo": "10 días hábiles desde el día siguiente a la publicación del extracto en el Boletín Oficial de Ceuta, manteniendo la opción de adhesión durante la promoción",
+				"plazoFin": null,
+				"requisitos": [
+					"Tener domicilio social y fiscal en la Ciudad Autónoma de Ceuta.",
+					"Ser autónomo o empresa registrada como agencia de viajes.",
+					"Estar dado de alta en el IAE (epígrafe 755.2) y Seguridad Social con anterioridad al 14 de marzo de 2020.",
+					"Estar inscrita en el Registro General de Empresas y Actividades Turísticas de Ceuta.",
+					"Crear y vender el paquete turístico Ceuta emociona según las condiciones exigidas.",
+					"Estar al corriente de las obligaciones tributarias y con la Seguridad Social.",
+					"No tener subvenciones pendientes de justificar ante la Ciudad de Ceuta."
+				],
+				"gastos": [
+					"Descuentos aplicados en billetes de transporte de llegada y salida",
+					"Descuentos en pernoctaciones de alojamiento",
+					"Descuentos en restaurantes adheridos",
+					"Descuentos en experiencias turísticas",
+					"Comisiones de venta por paquete gestionado"
+				],
+				"condiciones": {
+					"autonomos": "si",
+					"sociedades": "si",
+					"emprendedores": "no",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": null,
+				"finalidades": [],
+				"comoPedir": [
+					"Rellenar el modelo de solicitud oficial (Anexo I) y anexos obligatorios.",
+					"Presentar la documentación de forma presencial en el Registro de Servicios Turísticos de Ceuta o telemáticamente en la sede electrónica."
+				],
+				"documentacion": [
+					"Solicitud oficial (Anexo I)",
+					"Declaración responsable (Anexo II)",
+					"Consentimiento expreso para consulta de datos (Anexo III) o certificados originales",
+					"DNI o CIF del solicitante",
+					"DNI del representante legal en su caso",
+					"Escritura o estatutos de constitución inscritos",
+					"Acreditación de representación del firmante",
+					"Certificado de Inscripción en el Registro de Empresas Turísticas de Ceuta",
+					"Certificado bancario de titularidad de la cuenta",
+					"Certificados de estar al corriente con la AEAT, Hacienda de Ceuta y Seguridad Social",
+					"Póliza del seguro de responsabilidad civil",
+					"Certificado o alta en el IAE (modelo 036)"
+				],
+				"dondeSolicitar": "En el Registro de Servicios Turísticos de Ceuta o en la sede electrónica de la Ciudad Autónoma de Ceuta",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.5-flash"
+		},
+		{
+			"codigo": "949072",
+			"titulo": "Ayudas previstas en el Real Decreto 1173/2015, de 29 de diciembre, para la paralización temporal de la actividad pesquera profesional del año 2026 en las Illes Balears",
+			"organo": {
+				"nivel1": "AUTONOMICA",
+				"nivel2": "ILLES BALEARS",
+				"nivel3": "FONDO DE GARANTÍA AGRARIA Y PESQUERA DE LAS ISLAS BALEARES (FOGAIBA)"
+			},
+			"sede": "http://www.caib.es",
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 800000,
+			"beneficiarios": [
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "03.1",
+					"nombre": "Pesca"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES53",
+					"nombre": "ILLES BALEARS"
+				}
+			],
+			"finalidad": "Agricultura, Pesca y Alimentación",
+			"inicio": null,
+			"fin": "2027-01-29",
+			"textoInicio": "Desde el día siguiente a la publicación de la resolución en el BOIB",
+			"textoFin": null,
+			"bases": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-14283",
+			"documento": {
+				"id": 1577314,
+				"nombre": "AJ_61.26_-_Resolució_Paralització_Temporal_Pesca_2026_v5_ES_OK_imprimible.pdf"
+			},
+			"docs": [
+				1577314,
+				1577315
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949072",
+			"ia": {
+				"categoria": "ayuda",
+				"resumen": "Compensación económica para armadores y pescadores de buques de cerco y arrastre de fondo de Baleares para paliar las pérdidas durante los periodos de veda obligatoria o reducción de esfuerzo pesquero en el año 2026.",
+				"titular": "Ayudas por parada temporal de la flota pesquera en Baleares",
+				"paraQuien": "Armadores, propietarios y tripulantes de buques pesqueros profesionales de arrastre de fondo y cerco con puerto o actividad en las Illes Balears.",
+				"importe": "50 € por día para los marineros; para armadores, baremo diario por buque fijado según normativa. Presupuesto total de 800.000 €.",
+				"importeMaximo": null,
+				"plazo": "Desde el día siguiente a la publicación de la resolución en el BOIB hasta el 29 de enero de 2027.",
+				"plazoFin": "2027-01-29",
+				"requisitos": [
+					"Haber faenado en el mar al menos 120 días durante los dos años civiles anteriores a la solicitud.",
+					"Interrumpir la actividad pesquera de la embarcación o marinero durante al menos 30 días en el año 2026.",
+					"Para arrastre: buques incluidos en el anexo 1, en lista tercera, alta en el Registro de Flota y con puerto base en Baleares.",
+					"Para cerco: haber parado en 2026 durante el periodo de veda invernal en aguas interiores de Baleares.",
+					"Haber tramitado ante la autoridad laboral la suspensión de contratos o reducción de jornada de los tripulantes.",
+					"Pescadores: cotización mínima de 12 meses en el Régimen del Mar y estar de alta en la embarcación durante la inmovilización.",
+					"Estar al corriente con las obligaciones fiscales y con la Seguridad Social.",
+					"No haber cometido infracciones graves de pesca comunitaria, delitos ambientales ni fraude."
+				],
+				"gastos": [],
+				"condiciones": {
+					"autonomos": "si",
+					"sociedades": "si",
+					"emprendedores": "no",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": null,
+				"finalidades": [
+					"liquidez"
+				],
+				"comoPedir": [
+					"Acceder al trámite específico habilitado en la sede electrónica del Govern de les Illes Balears.",
+					"Rellenar el formulario electrónico de solicitud con todos los datos requeridos.",
+					"Adjuntar la documentación correspondiente según seas armador o tripulante.",
+					"Firmar y enviar la solicitud de forma telemática."
+				],
+				"documentacion": [
+					"Acreditación de la representación legal, si corresponde.",
+					"NIF y escrituras de constitución o estatutos inscritos en el registro, si es persona jurídica.",
+					"Comunicación de inicio del ERTE o reducción de jornada ante la autoridad laboral (o resolución si fue fuerza mayor).",
+					"Certificado de Capitanía Marítima con la tripulación enrolada en el periodo de parada.",
+					"Informe de vida laboral de la cuenta de cotización de los 12 meses de 2026 (armadores).",
+					"Hoja de registro marítimo del buque actualizada con fecha posterior a la parada.",
+					"Declaración responsable según el modelo web del FOGAIBA.",
+					"Para pescadores: certificado del ISM de alta en la embarcación y copia de la libreta de embarcación actualizada.",
+					"Para pescadores: documento que acredite la inclusión en la suspensión o reducción de jornada laboral.",
+					"Para ayudas superiores a 30.000 €: acreditación del cumplimiento de plazos de pago (morosidad comercial)."
+				],
+				"dondeSolicitar": "En la sede electrónica de la Comunidad Autónoma de las Illes Balears",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.8-flash"
+		},
+		{
+			"codigo": "949057",
+			"titulo": "CELEBRACIÓN DEL VII CONCURSO DE DECORACIÓN NAVIDEÑA DE BALCONES, VENTANAS Y FACHADAS DE VIVIENDAS PARTICULARES Y ESCAPARATES DE ESTABLECIMIENTOS.",
+			"organo": {
+				"nivel1": "LOCAL",
+				"nivel2": "CERVERA DE PISUERGA",
+				"nivel3": "AYUNTAMIENTO DE CERVERA DE PISUERGA"
+			},
+			"sede": null,
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 600,
+			"beneficiarios": [
+				"PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "93.2",
+					"nombre": "Otras actividades recreativas y de entretenimiento"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES414",
+					"nombre": "Palencia"
+				}
+			],
+			"finalidad": "Cultura",
+			"inicio": "2026-12-16",
+			"fin": "2026-12-23",
+			"textoInicio": null,
+			"textoFin": null,
+			"bases": "https://cerveradepisuerga.sedelectronica.es/preview-document/45f38d5d-2917-4f5e-9102-1cb7f7344f28/",
+			"documento": {
+				"id": 1577266,
+				"nombre": "20251215_Resolución_DECRETO 2025-0833 [Bases Concurso Ollas Ferroviarias 2026].pdf"
+			},
+			"docs": [
+				1577266
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949057",
+			"ia": {
+				"categoria": "premio",
+				"resumen": "Concurso gastronómico para elaborar guisos tradicionales de patatas con carne de vacuno en olla ferroviaria, que se celebrará el 11 de enero de 2026 en Cervera de Pisuerga, con premios para los mejores platos.",
+				"titular": "V Concurso de Ollas ferroviarias en Cervera de Pisuerga",
+				"paraQuien": "Personas a título individual o en grupo que preparen un guiso de olla ferroviaria en el concurso.",
+				"importe": "Premios de entre 100 € y 250 € según la categoría y la posición obtenida.",
+				"importeMaximo": 250,
+				"plazo": "Hasta las 14:00 horas del 8 de enero de 2026.",
+				"plazoFin": null,
+				"requisitos": [
+					"Elaborar un guiso de patatas con carne de vacuno (el Ayuntamiento aporta la carne y las patatas).",
+					"Cocinar todo el guiso de principio a fin al aire libre y de cara al público en el lugar indicado.",
+					"Elaborar una olla de 20 raciones como máximo.",
+					"Presentar una sola inscripción por participante o grupo.",
+					"Presentar el guiso al jurado entre las 13:30 h y las 14:30 h del día 11 de enero de 2026."
+				],
+				"gastos": [],
+				"condiciones": {
+					"autonomos": "no_consta",
+					"sociedades": "no_consta",
+					"emprendedores": "no_consta",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": null,
+				"finalidades": [],
+				"comoPedir": [
+					"Inscribirse presencialmente en el Registro del Ayuntamiento de Cervera de Pisuerga.",
+					"Si tienes dificultades, puedes enviar los datos por correo a culturacerveradepisuerga@gmail.com o por WhatsApp al 618213539.",
+					"Recoger el número de participante el día del concurso a partir de las 9:00 h en la carpa de la plaza Mayor de Cervera de Pisuerga."
+				],
+				"documentacion": [
+					"Nombre y apellidos",
+					"Dirección completa y teléfono de contacto",
+					"Número de DNI o NIE",
+					"Número de raciones de las que se compone la olla (máximo 20 raciones)"
+				],
+				"dondeSolicitar": "En el Registro del Ayuntamiento de Cervera de Pisuerga, por correo electrónico a culturacerveradepisuerga@gmail.com o por WhatsApp al teléfono 618213539.",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.8-flash",
+			"cierreDescartado": {
+				"fecha": "2026-01-08",
+				"motivo": "no coincide con la de la BDNS (2026-12-23)"
+			}
+		},
+		{
+			"codigo": "949031",
+			"titulo": "Ayudas de la medida de promoción de productos vinícolas en los mercados de terceros países",
+			"organo": {
+				"nivel1": "AUTONOMICA",
+				"nivel2": "CATALUÑA",
+				"nivel3": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ"
+			},
+			"sede": null,
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 8000000,
+			"beneficiarios": [
+				"GRAN EMPRESA",
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "11",
+					"nombre": "Fabricación de bebidas"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES51",
+					"nombre": "CATALUÑA"
+				}
+			],
+			"finalidad": "Agricultura, Pesca y Alimentación",
+			"inicio": null,
+			"fin": "2026-12-30",
+			"textoInicio": "Des de l’endemà de la publicació en el diari oficial de la convocatòria inicial",
+			"textoFin": null,
+			"bases": "https://www.boe.es/eli/es/rd/2022/10/25/905/con",
+			"documento": {
+				"id": 1577216,
+				"nombre": "RESOLUCIÓN PROMOCIÓN DE VINOS.pdf"
+			},
+			"docs": [
+				1577216,
+				1577217
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949031",
+			"ia": {
+				"categoria": "ayuda",
+				"resumen": "Ayudas para financiar acciones de promoción y comunicación de productos vitivinícolas en mercados de países fuera de la Unión Europea durante la campaña 2027-2028, con el objetivo de mejorar la comercialización y competitividad del vino.",
+				"titular": "Promoción de vinos en terceros países en Cataluña",
+				"paraQuien": "Empresas y entidades del sector vitivinícola que cumplan con los requisitos de la normativa básica estatal.",
+				"importe": "Hasta el 5 % del presupuesto asignado a la medida por beneficiario (dotación total en Cataluña de 8.000.000 €)",
+				"importeMaximo": null,
+				"plazo": "Hasta el 30 de diciembre de 2026",
+				"plazoFin": "2026-12-30",
+				"requisitos": [
+					"Cumplir con las condiciones fijadas en el artículo 60 del Real Decreto 905/2022.",
+					"Acreditar el cumplimiento de la cuota legal de reserva para personas con discapacidad mediante declaración responsable.",
+					"Ejecutar y justificar al menos el 50 % del presupuesto aprobado del programa para tener derecho al cobro de la ayuda."
+				],
+				"gastos": [
+					"Actuaciones y gastos de promoción y comunicación en países terceros previstos en el Real Decreto 905/2022."
+				],
+				"condiciones": {
+					"autonomos": "no_consta",
+					"sociedades": "si",
+					"emprendedores": "no",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": "La concesión final está condicionada a la disponibilidad de fondos europeos del futuro marco financiero 2028-2034.",
+				"finalidades": [
+					"exportar"
+				],
+				"comoPedir": [
+					"Acceder a la sede electrónica de la Generalitat de Catalunya.",
+					"Rellenar la solicitud telemática según los modelos oficiales normalizados.",
+					"Aportar la documentación y declaraciones responsables requeridas y enviar el formulario de forma telemática."
+				],
+				"documentacion": [
+					"Modelos oficiales de solicitud normalizados.",
+					"Documentación técnica y justificativa especificada en el artículo 3 de la Orden ACC/280/2022.",
+					"Declaraciones responsables exigidas por el artículo 4 de la Orden ACC/280/2022, incluyendo la de discapacidad."
+				],
+				"dondeSolicitar": "En la sede electrónica de la Generalitat de Catalunya",
+				"enlaceSolicitud": null
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.8-flash"
+		},
+		{
+			"codigo": "949030",
+			"titulo": "Subvenciones destinadas a la escolarización de niños de cero a tres años en las guarderías infantiles de titularidad privada, para el curso 2026-2027",
+			"organo": {
+				"nivel1": "AUTONOMICA",
+				"nivel2": "CATALUÑA",
+				"nivel3": "DEPARTAMENT D'EDUCACIÓ I FORMACIÓ PROFESSIONAL"
+			},
+			"sede": null,
+			"publicada": "2026-12-16",
+			"tipo": "Concurrencia competitiva - canónica",
+			"presupuesto": 14625000,
+			"beneficiarios": [
+				"PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+				"PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+			],
+			"sectores": [
+				{
+					"codigo": "85.1",
+					"nombre": "Educación preprimaria"
+				}
+			],
+			"regiones": [
+				{
+					"codigo": "ES51",
+					"nombre": "CATALUÑA"
+				}
+			],
+			"finalidad": "Educación",
+			"inicio": "2027-02-01",
+			"fin": "2027-02-19",
+			"textoInicio": null,
+			"textoFin": null,
+			"bases": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1058673",
+			"documento": {
+				"id": 1577210,
+				"nombre": "20261215_486_convollars_26_27_t_signed.pdf"
+			},
+			"docs": [
+				1577210,
+				1577211
+			],
+			"enlace": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949030",
+			"ia": {
+				"categoria": "ayuda",
+				"resumen": "Subvenciones dirigidas a guarderías infantiles de titularidad privada en Cataluña para financiar los costes de escolarización de niños de 0 a 3 años durante el curso 2026-2027. El importe recibido debe repercutirse íntegramente en el descuento de las cuotas a las familias.",
+				"titular": "Ayudas a guarderías privadas para escolarización en Cataluña",
+				"paraQuien": "Titulares de guarderías infantiles de titularidad privada en Cataluña.",
+				"importe": "Módulo de 1.000 € por alumno de tercer curso (más 1.000 € extra si la familia es vulnerable) y 500 € en primer y segundo curso para centros de iniciativa social.",
+				"importeMaximo": null,
+				"plazo": "Del 1 al 19 de febrero de 2027.",
+				"plazoFin": "2027-02-19",
+				"requisitos": [
+					"Ser titular de una guardería infantil de titularidad privada.",
+					"Tener al alumnado inscrito en el Registro de Alumnos de Cataluña (RALC) a 31 de enero de 2027.",
+					"Repercutir el importe de la ayuda íntegramente en las cuotas de las familias.",
+					"No superar la capacidad máxima de plazas autorizadas por grupo de edad."
+				],
+				"gastos": [
+					"Costes derivados del servicio de escolarización de los niños durante el curso 2026-2027."
+				],
+				"condiciones": {
+					"autonomos": "no_consta",
+					"sociedades": "no_consta",
+					"emprendedores": "no",
+					"maxEmpleados": null,
+					"antiguedadMinMeses": null,
+					"antiguedadMaxMeses": null,
+					"municipio": null
+				},
+				"dudas": null,
+				"finalidades": [
+					"liquidez"
+				],
+				"comoPedir": [
+					"Acceder a la sede electrónica habilitada por la Generalitat de Cataluña.",
+					"Rellenar y presentar la solicitud de forma telemática según el modelo oficial."
+				],
+				"documentacion": [
+					"Escritura de constitución y estatutos digitalizados (si aplica).",
+					"Acreditación digitalizada de la representación legal.",
+					"Evidencia de cuentas anuales accesibles al público en caso de asociaciones.",
+					"Certificado de auditoría sobre plazo de pagos a proveedores si la ayuda supera 30.000 €.",
+					"Documento firmado por la unidad familiar y certificados de renta/vulnerabilidad si se solicita el módulo adicional."
+				],
+				"dondeSolicitar": "En la sede electrónica de la Generalitat de Cataluña.",
+				"enlaceSolicitud": "http://tramits.gencat.cat"
+			},
+			"comprobada": "2026-12-16",
+			"alta": "2026-12-16",
+			"iaModelo": "gemini-3.6-flash"
+		},
 		{
 			"codigo": "948944",
 			"titulo": "Ayudas extraordinarias AESE 2026 Reglamento UE 1408/2013",
@@ -2477,7 +3496,7 @@
 			"ia": null,
 			"comprobada": "2026-12-16",
 			"alta": "2026-12-16",
-			"iaIntentos": 2,
+			"iaIntentos": 3,
 			"iaIntentadoEl": "2026-12-16",
 			"iaError": "no es un PDF (2026_KDL_DEIALDIA_def.docx)"
 		},
@@ -103967,15 +104986,15 @@
 	],
 	"salud": {
 		"recogida": {
-			"fecha": "2026-12-16T07:08:18.750Z",
+			"fecha": "2026-12-16T16:15:04.465Z",
 			"nuevasSinFicha": 0,
-			"fichasComprobadas": 384,
+			"fichasComprobadas": 0,
 			"fichasFallidas": 1
 		},
 		"lectura": {
-			"fecha": "2026-12-16T07:12:53.550Z",
-			"pendientes": 1,
-			"leidas": 6,
+			"fecha": "2026-12-16T16:28:16.998Z",
+			"pendientes": 0,
+			"leidas": 10,
 			"fallidas": 1,
 			"ultimaLectura": "2026-12-16",
 			"conError": 19,
